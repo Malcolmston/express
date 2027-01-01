@@ -4,7 +4,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 func run(t *testing.T, o Options) string {

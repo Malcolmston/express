@@ -3,7 +3,7 @@ package qs_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/qs"
+	"goported.com/express/qs"
 )
 
 // ExampleParse reconstructs a nested object from bracket notation. The key

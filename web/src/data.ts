@@ -12,7 +12,7 @@ export const NODE_ACCENT = '#8cc84b';
 
 export const EXPRESS: Lib = {
   id: "express", name: "Express", icon: '<i class="fa-solid fa-route"></i>', accent: "#00add8",
-  pkg: "github.com/malcolmston/express", node: "expressjs/express",
+  pkg: "goported.com/express", node: "expressjs/express",
   repo: "https://github.com/malcolmston/express", docs: "https://malcolmston.github.io/express/",
   tagline: "Fast, unopinionated, minimalist web framework.",
   blurb: "Routing, middleware chains, views, content negotiation and streaming — the Express you know, in Go, " +

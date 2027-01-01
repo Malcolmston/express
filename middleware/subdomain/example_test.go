@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/subdomain"
+	"goported.com/express"
+	"goported.com/express/middleware/subdomain"
 )
 
 // ExampleNew wires the subdomain middleware into an express application and

@@ -1,6 +1,6 @@
 # contentrange — formats and parses HTTP Content-Range header values using only the Go standard library
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/contentrange.svg)](https://pkg.go.dev/github.com/malcolmston/express/contentrange)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/contentrange.svg)](https://pkg.go.dev/goported.com/express/contentrange)
 
 Package contentrange formats and parses HTTP Content-Range header values using
 only the Go standard library. It provides Format to build a header string from
@@ -18,11 +18,11 @@ interpret one.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/contentrange"
+import "goported.com/express/contentrange"
 ```
 
 ## Usage
@@ -70,7 +70,7 @@ bytes 0-499/*
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/contentrange).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/contentrange).
 
 ## Deviations from upstream
 
@@ -79,6 +79,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

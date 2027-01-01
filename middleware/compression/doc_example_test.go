@@ -5,8 +5,8 @@ import (
 	"net/http/httptest"
 	"strings"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/compression"
+	"goported.com/express"
+	"goported.com/express/middleware/compression"
 )
 
 // Example demonstrates gzip-compressing responses with the compression

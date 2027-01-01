@@ -5,7 +5,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 func sub(t *testing.T, h express.Handler, host string) string {

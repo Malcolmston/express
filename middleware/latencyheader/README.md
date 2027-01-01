@@ -1,6 +1,6 @@
 # latencyheader — provides middleware that measures how long a request takes to process and records
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/latencyheader.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/latencyheader)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/latencyheader.svg)](https://pkg.go.dev/goported.com/express/middleware/latencyheader)
 
 Package latencyheader provides middleware that measures how long a request
 takes to process and records the elapsed milliseconds in a response header
@@ -21,11 +21,11 @@ reproducible in tests.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/latencyheader"
+import "goported.com/express/middleware/latencyheader"
 ```
 
 ## Usage
@@ -69,7 +69,7 @@ cur := time.Unix(0, 0)
 | `Options` | Options configures the latency-header middleware. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/latencyheader).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/latencyheader).
 
 ## Deviations from upstream
 
@@ -78,6 +78,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

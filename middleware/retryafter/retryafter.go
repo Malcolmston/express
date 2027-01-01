@@ -46,7 +46,7 @@ package retryafter
 import (
 	"strconv"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Options configures the retry-after middleware.

@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/correlationid"
+	"goported.com/express"
+	"goported.com/express/middleware/correlationid"
 )
 
 // Example wires the correlation-id middleware into an express application and

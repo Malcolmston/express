@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 func TestLogsSlowRequest(t *testing.T) {

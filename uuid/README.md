@@ -1,6 +1,6 @@
 # uuid — generates and parses RFC 4122 universally unique identifiers
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/uuid.svg)](https://pkg.go.dev/github.com/malcolmston/express/uuid)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/uuid.svg)](https://pkg.go.dev/goported.com/express/uuid)
 
 Package uuid generates and parses RFC 4122 universally unique identifiers. It
 is a small, standard-library-only Go port of the npm "uuid" package, exposing
@@ -21,11 +21,11 @@ from an existing name.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/uuid"
+import "goported.com/express/uuid"
 ```
 
 ## Usage
@@ -62,7 +62,7 @@ b, err := uuid.Parse("6ba7b810-9dad-11d1-80b4-00c04fd430c8")
 `NamespaceDNS`, `NamespaceURL`, `NamespaceOID`, `NamespaceX500`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/uuid).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/uuid).
 
 ## Deviations from upstream
 
@@ -71,6 +71,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

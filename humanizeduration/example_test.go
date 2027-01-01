@@ -3,7 +3,7 @@ package humanizeduration_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/humanizeduration"
+	"goported.com/express/humanizeduration"
 )
 
 // ExampleHumanize shows the default rendering of a millisecond count into an

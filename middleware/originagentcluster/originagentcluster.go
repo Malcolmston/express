@@ -37,7 +37,7 @@
 // resulting header and value on every response are identical.
 package originagentcluster
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // New returns middleware that sets Origin-Agent-Cluster: ?1.
 func New() express.Handler {

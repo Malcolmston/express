@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/favicon"
+	"goported.com/express"
+	"goported.com/express/middleware/favicon"
 )
 
 // Example demonstrates how the favicon middleware short-circuits /favicon.ico

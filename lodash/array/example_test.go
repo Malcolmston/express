@@ -3,7 +3,7 @@ package array_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/lodash/array"
+	"goported.com/express/lodash/array"
 )
 
 // ExampleChunk splits a slice into consecutive groups of at most the requested

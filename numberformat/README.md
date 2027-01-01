@@ -1,6 +1,6 @@
 # numberformat — standard-library-only Go port of the number presentation helpers popularised by the npm
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/numberformat.svg)](https://pkg.go.dev/github.com/malcolmston/express/numberformat)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/numberformat.svg)](https://pkg.go.dev/goported.com/express/numberformat)
 
 Package numberformat is a standard-library-only Go port of the number
 presentation helpers popularised by the npm packages numeral.js and
@@ -20,11 +20,11 @@ with k/M/B/T suffixes. RoundTo exposes the underlying decimal rounding.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/numberformat"
+import "goported.com/express/numberformat"
 ```
 
 ## Exported surface
@@ -45,7 +45,7 @@ import "github.com/malcolmston/express/numberformat"
 | `func Unformat(s string) (float64, error)` | Unformat parses a human-formatted number string back to a float64, ignoring any grouping separators, currency symbols, percent signs and surrounding… |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/numberformat).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/numberformat).
 
 ## Deviations from upstream
 
@@ -54,6 +54,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

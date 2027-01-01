@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/malcolmston/express/httperrors"
+	"goported.com/express/httperrors"
 )
 
 // JSON returns middleware that parses JSON request bodies into a

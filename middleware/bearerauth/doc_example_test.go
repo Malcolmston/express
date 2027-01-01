@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/bearerauth"
+	"goported.com/express"
+	"goported.com/express/middleware/bearerauth"
 )
 
 // ExampleNew builds bearer authentication middleware and mounts it in front of

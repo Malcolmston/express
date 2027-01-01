@@ -29,7 +29,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/malcolmston/express/validator"
+	"goported.com/express/validator"
 )
 
 // emailValid reports whether the port's Email() rule accepts s.

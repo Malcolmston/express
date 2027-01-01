@@ -1,6 +1,6 @@
 # accesslog — provides middleware that writes an Apache "combined" style access log line for every
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/accesslog.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/accesslog)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/accesslog.svg)](https://pkg.go.dev/goported.com/express/middleware/accesslog)
 
 Package accesslog provides middleware that writes an Apache "combined" style
 access log line for every request once it completes. It is the Go analogue of
@@ -18,11 +18,11 @@ entire application, or attach it to a specific router to log only a subtree.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/accesslog"
+import "goported.com/express/middleware/accesslog"
 ```
 
 ## Usage
@@ -62,7 +62,7 @@ var buf bytes.Buffer
 | `Options` | Options configures the access log middleware. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/accesslog).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/accesslog).
 
 ## Deviations from upstream
 
@@ -71,6 +71,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -46,7 +46,7 @@ package origincheck
 import (
 	"net/url"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Options configures the origin-check middleware.

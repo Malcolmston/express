@@ -3,7 +3,7 @@ package statuses_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/statuses"
+	"goported.com/express/statuses"
 )
 
 // ExampleMessage looks up the canonical reason phrase for a numeric HTTP status

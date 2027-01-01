@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/malcolmston/express/ms"
+	"goported.com/express/ms"
 )
 
 // ExampleParse converts a human-readable duration string into a

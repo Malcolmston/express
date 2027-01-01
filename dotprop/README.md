@@ -1,6 +1,6 @@
 # dotprop — provides get/set/has/delete access to nested map`string`any structures using dotted
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/dotprop.svg)](https://pkg.go.dev/github.com/malcolmston/express/dotprop)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/dotprop.svg)](https://pkg.go.dev/goported.com/express/dotprop)
 
 Package dotprop provides get/set/has/delete access to nested map`string`any
 structures using dotted path strings, mirroring the behavior of the npm
@@ -20,11 +20,11 @@ panics.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/dotprop"
+import "goported.com/express/dotprop"
 ```
 
 ## Usage
@@ -58,7 +58,7 @@ obj := map[string]any{
 | `func Set(obj map[string]any, path string, value any) map[string]any` | Set assigns value at the given dotted path, creating intermediate map`string`any nodes as needed. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/dotprop).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/dotprop).
 
 ## Deviations from upstream
 
@@ -67,6 +67,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

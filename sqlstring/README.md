@@ -1,6 +1,6 @@
 # sqlstring — provides MySQL-style value and identifier escaping and query formatting
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/sqlstring.svg)](https://pkg.go.dev/github.com/malcolmston/express/sqlstring)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/sqlstring.svg)](https://pkg.go.dev/goported.com/express/sqlstring)
 
 Package sqlstring provides MySQL-style value and identifier escaping and query
 formatting. It is a Go port of the npm "sqlstring" library (the escaping
@@ -20,11 +20,11 @@ SQL literal.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/sqlstring"
+import "goported.com/express/sqlstring"
 ```
 
 ## Usage
@@ -78,7 +78,7 @@ NULL
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/sqlstring).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/sqlstring).
 
 ## Deviations from upstream
 
@@ -87,6 +87,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

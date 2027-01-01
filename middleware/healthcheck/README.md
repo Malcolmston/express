@@ -1,6 +1,6 @@
 # healthcheck — provides a liveness/readiness endpoint for the express framework
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/healthcheck.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/healthcheck)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/healthcheck.svg)](https://pkg.go.dev/goported.com/express/middleware/healthcheck)
 
 Package healthcheck provides a liveness/readiness endpoint for the express
 framework. It is a stdlib-only analogue of Node health-check middlewares such
@@ -20,11 +20,11 @@ so operators can see *why* a check failed.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/healthcheck"
+import "goported.com/express/middleware/healthcheck"
 ```
 
 ## Usage
@@ -68,7 +68,7 @@ body: {"status":"ok","checks":{"cache":"ok","db":"ok"}}
 | `Options` | Options configures the healthcheck middleware. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/healthcheck).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/healthcheck).
 
 ## Deviations from upstream
 
@@ -77,6 +77,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

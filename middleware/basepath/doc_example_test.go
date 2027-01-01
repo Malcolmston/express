@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/basepath"
+	"goported.com/express"
+	"goported.com/express/middleware/basepath"
 )
 
 // ExampleNew demonstrates serving routes authored at root paths while the

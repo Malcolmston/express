@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/cookiesession"
+	"goported.com/express"
+	"goported.com/express/middleware/cookiesession"
 )
 
 // Example demonstrates a signed, stateless session round-trip with the

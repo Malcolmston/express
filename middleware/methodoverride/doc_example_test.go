@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/methodoverride"
+	"goported.com/express"
+	"goported.com/express/middleware/methodoverride"
 )
 
 // ExampleNew demonstrates letting an HTML-form-style POST emulate a DELETE by

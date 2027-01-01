@@ -1,6 +1,6 @@
 # referercheck — provides middleware that rejects requests whose Referer header host is not
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/referercheck.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/referercheck)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/referercheck.svg)](https://pkg.go.dev/goported.com/express/middleware/referercheck)
 
 Package referercheck provides middleware that rejects requests whose Referer
 header host is not in a configured allowlist. It ports the classic Node
@@ -19,11 +19,11 @@ the Referer header can be suppressed or stripped by proxies and privacy tools.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/referercheck"
+import "goported.com/express/middleware/referercheck"
 ```
 
 ## Usage
@@ -76,7 +76,7 @@ missing:    403
 | `Options` | Options configures the referer-check middleware. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/referercheck).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/referercheck).
 
 ## Deviations from upstream
 
@@ -85,6 +85,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

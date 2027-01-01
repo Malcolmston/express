@@ -5,8 +5,8 @@ import (
 	"net/http/httptest"
 	"time"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/ratelimit"
+	"goported.com/express"
+	"goported.com/express/middleware/ratelimit"
 )
 
 // ExampleNew demonstrates the fixed-window rate limiter rejecting a client that

@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/notfound"
+	"goported.com/express"
+	"goported.com/express/middleware/notfound"
 )
 
 // ExampleNew shows the notfound handler acting as the terminal 404 responder for

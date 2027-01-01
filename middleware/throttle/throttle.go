@@ -52,7 +52,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Options configures the throttle middleware.

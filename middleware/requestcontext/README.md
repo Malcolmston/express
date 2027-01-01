@@ -1,6 +1,6 @@
 # requestcontext — provides middleware that attaches a small request-scoped context to each request
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/requestcontext.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/requestcontext)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/requestcontext.svg)](https://pkg.go.dev/goported.com/express/middleware/requestcontext)
 
 Package requestcontext provides middleware that attaches a small
 request-scoped context to each request: a unique request ID and a start
@@ -23,11 +23,11 @@ duration suitable for latency logging.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/requestcontext"
+import "goported.com/express/middleware/requestcontext"
 ```
 
 ## Usage
@@ -87,7 +87,7 @@ header: req-123
 `HeaderName`, `Key`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/requestcontext).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/requestcontext).
 
 ## Deviations from upstream
 
@@ -96,6 +96,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

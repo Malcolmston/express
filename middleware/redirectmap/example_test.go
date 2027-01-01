@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/redirectmap"
+	"goported.com/express"
+	"goported.com/express/middleware/redirectmap"
 )
 
 // ExampleNew builds a static redirect table and drives two requests through it.

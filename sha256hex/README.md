@@ -1,6 +1,6 @@
 # sha256hex — provides small, allocation-light helpers that hash bytes or strings and return
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/sha256hex.svg)](https://pkg.go.dev/github.com/malcolmston/express/sha256hex)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/sha256hex.svg)](https://pkg.go.dev/goported.com/express/sha256hex)
 
 Package sha256hex provides small, allocation-light helpers that hash bytes or
 strings and return the digest as a lowercase hexadecimal string. It is a
@@ -23,11 +23,11 @@ two forms are exact equivalents for UTF-8 text.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/sha256hex"
+import "goported.com/express/sha256hex"
 ```
 
 ## Usage
@@ -59,7 +59,7 @@ f7bc83f430538424b13298e6aa6fb143ef4d59a14946175997479dbc2d1a3cd8
 | `func SHA256String(s string) string` | SHA256String returns the lowercase hex SHA-256 digest of s. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/sha256hex).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/sha256hex).
 
 ## Deviations from upstream
 
@@ -68,6 +68,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -1,6 +1,6 @@
 # requestid — provides express middleware that assigns each request a unique identifier
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/requestid.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/requestid)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/requestid.svg)](https://pkg.go.dev/goported.com/express/middleware/requestid)
 
 Package requestid provides express middleware that assigns each request a
 unique identifier, echoes it on the response, and stores it on the request for
@@ -21,11 +21,11 @@ being minted at each hop.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/requestid"
+import "goported.com/express/middleware/requestid"
 ```
 
 ## Usage
@@ -71,7 +71,7 @@ trace-abc
 `ContextKey`, `DefaultHeader`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/requestid).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/requestid).
 
 ## Deviations from upstream
 
@@ -80,6 +80,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

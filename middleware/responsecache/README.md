@@ -1,6 +1,6 @@
 # responsecache — provides simple in-memory caching of successful GET responses
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/responsecache.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/responsecache)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/responsecache.svg)](https://pkg.go.dev/goported.com/express/middleware/responsecache)
 
 Package responsecache provides simple in-memory caching of successful GET
 responses. It is the express framework's Go analogue of Node caching
@@ -21,11 +21,11 @@ map, use it for a bounded set of hot URIs rather than as a general store.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/responsecache"
+import "goported.com/express/middleware/responsecache"
 ```
 
 ## Usage
@@ -76,7 +76,7 @@ handler ran 1 time(s)
 | `Options` | Options configures the response cache. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/responsecache).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/responsecache).
 
 ## Deviations from upstream
 
@@ -85,6 +85,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

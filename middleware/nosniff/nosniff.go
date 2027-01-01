@@ -36,7 +36,7 @@
 // header casing canonically there is no configuration surface to diverge on.
 package nosniff
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // New returns middleware that sets X-Content-Type-Options: nosniff.
 func New() express.Handler {

@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/referercheck"
+	"goported.com/express"
+	"goported.com/express/middleware/referercheck"
 )
 
 // ExampleNew guards a route with a Referer allowlist and drives three requests

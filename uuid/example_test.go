@@ -3,7 +3,7 @@ package uuid_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/uuid"
+	"goported.com/express/uuid"
 )
 
 // ExampleV4 generates a random version 4 UUID. The value is random, so the

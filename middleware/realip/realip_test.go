@@ -5,7 +5,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 func resolveWith(t *testing.T, header, value string, opts ...Options) string {

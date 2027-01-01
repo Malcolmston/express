@@ -7,8 +7,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/etag"
+	"goported.com/express"
+	"goported.com/express/middleware/etag"
 )
 
 // Example demonstrates the conditional-request behavior of the etag middleware.

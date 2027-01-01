@@ -1,6 +1,6 @@
 # base64url — encodes and decodes byte data using the RFC 4648 url-safe base64 alphabet without
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/base64url.svg)](https://pkg.go.dev/github.com/malcolmston/express/base64url)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/base64url.svg)](https://pkg.go.dev/goported.com/express/base64url)
 
 Package base64url encodes and decodes byte data using the RFC 4648 url-safe
 base64 alphabet without padding, as used in JWTs and other web tokens. It
@@ -20,11 +20,11 @@ web-facing identifiers.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/base64url"
+import "goported.com/express/base64url"
 ```
 
 ## Usage
@@ -59,7 +59,7 @@ s, err := base64url.DecodeString("PDxoZWxsbz4-")
 | `func ToBase64(s string) string` | ToBase64 converts a base64url string to a standard base64 string with padding. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/base64url).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/base64url).
 
 ## Deviations from upstream
 
@@ -68,6 +68,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

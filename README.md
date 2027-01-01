@@ -5,8 +5,8 @@
 [![Go Vuln](https://github.com/Malcolmston/express/actions/workflows/go-vuln.yml/badge.svg)](https://github.com/Malcolmston/express/actions/workflows/go-vuln.yml)
 [![Web Unit](https://github.com/Malcolmston/express/actions/workflows/web-unit.yml/badge.svg)](https://github.com/Malcolmston/express/actions/workflows/web-unit.yml)
 [![Web E2E](https://github.com/Malcolmston/express/actions/workflows/web-e2e.yml/badge.svg)](https://github.com/Malcolmston/express/actions/workflows/web-e2e.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express.svg)](https://pkg.go.dev/github.com/malcolmston/express)
-[![Go Report Card](https://goreportcard.com/badge/github.com/malcolmston/express)](https://goreportcard.com/report/github.com/malcolmston/express)
+[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express.svg)](https://pkg.go.dev/goported.com/express)
+[![Go Report Card](https://goreportcard.com/badge/goported.com/express)](https://goreportcard.com/report/goported.com/express)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/Malcolmston/express)](go.mod)
 [![Release](https://img.shields.io/github/v/release/Malcolmston/express?sort=semver)](https://github.com/Malcolmston/express/releases)
 [![Last Commit](https://img.shields.io/github/last-commit/Malcolmston/express)](https://github.com/Malcolmston/express/commits)
@@ -29,7 +29,7 @@ package main
 import (
 	"log"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 func main() {
@@ -46,7 +46,7 @@ func main() {
 ## Install
 
 ```sh
-go get github.com/malcolmston/express
+go get goported.com/express
 ```
 
 ## Concepts
@@ -229,10 +229,10 @@ is standard-library only.
 
 ```go
 import (
-	"github.com/malcolmston/express/middleware/cors"
-	"github.com/malcolmston/express/middleware/helmet"
-	"github.com/malcolmston/express/middleware/ratelimit"
-	"github.com/malcolmston/express/middleware/compression"
+	"goported.com/express/middleware/cors"
+	"goported.com/express/middleware/helmet"
+	"goported.com/express/middleware/ratelimit"
+	"goported.com/express/middleware/compression"
 )
 
 app.Use(helmet.New())
@@ -301,7 +301,7 @@ that rejects invalid requests with a `400` JSON body — or call `Validate` on a
 map directly.
 
 ```go
-import "github.com/malcolmston/express/validator"
+import "goported.com/express/validator"
 
 schema := validator.Schema{
 	validator.Field("email").Required().Email(),

@@ -5,7 +5,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 func parse(t *testing.T, uaStr string) UserAgent {

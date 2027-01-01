@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 func TestCachesGet(t *testing.T) {

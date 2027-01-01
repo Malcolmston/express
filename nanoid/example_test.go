@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/malcolmston/express/nanoid"
+	"goported.com/express/nanoid"
 )
 
 // ExampleNew generates an identifier with the package defaults: the 64-character

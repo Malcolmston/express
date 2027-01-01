@@ -1,6 +1,6 @@
 # camelcase — converts dash/dot/underscore/space separated (and mixed-case) strings into camelCase
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/camelcase.svg)](https://pkg.go.dev/github.com/malcolmston/express/camelcase)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/camelcase.svg)](https://pkg.go.dev/goported.com/express/camelcase)
 [![Parity](https://img.shields.io/badge/parity-100%25-brightgreen)](https://github.com/malcolmston/go/tree/main/parity/express/nested/camelcase)
 
 Package camelcase converts dash/dot/underscore/space separated (and
@@ -22,11 +22,11 @@ the same canonical output regardless of how the caller happened to write them.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/camelcase"
+import "goported.com/express/camelcase"
 ```
 
 ## Usage
@@ -59,7 +59,7 @@ fooBarBaz
 | `Options` | Options configures how CamelCaseWith transforms a string. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/camelcase).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/camelcase).
 
 ## Measured parity
 
@@ -84,6 +84,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

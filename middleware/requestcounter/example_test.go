@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/requestcounter"
+	"goported.com/express"
+	"goported.com/express/middleware/requestcounter"
 )
 
 // ExampleNew demonstrates the two-value shape of the requestcounter

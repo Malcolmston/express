@@ -3,7 +3,7 @@ package jwtdecode_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/jwtdecode"
+	"goported.com/express/jwtdecode"
 )
 
 // token is the canonical HS256 example JWT whose payload carries the claims

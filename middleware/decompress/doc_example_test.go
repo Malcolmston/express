@@ -8,8 +8,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/decompress"
+	"goported.com/express"
+	"goported.com/express/middleware/decompress"
 )
 
 // Example sends a gzip-encoded request body through the decompress middleware and

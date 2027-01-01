@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/retryafter"
+	"goported.com/express"
+	"goported.com/express/middleware/retryafter"
 )
 
 // ExampleNew mounts the retry-after middleware and drives two requests through

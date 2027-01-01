@@ -1,6 +1,6 @@
 # validatorjs — standalone port of the popular npm "validatorjs" (and the closely related
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/validatorjs.svg)](https://pkg.go.dev/github.com/malcolmston/express/validatorjs)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/validatorjs.svg)](https://pkg.go.dev/goported.com/express/validatorjs)
 
 Package validatorjs is a standalone port of the popular npm "validatorjs" (and
 the closely related "validator.js") string validation library to idiomatic Go.
@@ -20,11 +20,11 @@ validation logic or to pass around as func(string) bool values.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/validatorjs"
+import "goported.com/express/validatorjs"
 ```
 
 ## Usage
@@ -73,7 +73,7 @@ false
 | `func IsUUID(s string) bool` | IsUUID reports whether s is a valid UUID of any version (1-5), matching the canonical 8-4-4-4-12 hexadecimal format. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/validatorjs).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/validatorjs).
 
 ## Deviations from upstream
 
@@ -82,6 +82,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

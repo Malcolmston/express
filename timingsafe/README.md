@@ -1,6 +1,6 @@
 # timingsafe — compares byte slices and strings in constant time to avoid leaking secrets through
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/timingsafe.svg)](https://pkg.go.dev/github.com/malcolmston/express/timingsafe)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/timingsafe.svg)](https://pkg.go.dev/goported.com/express/timingsafe)
 
 Package timingsafe compares byte slices and strings in constant time to avoid
 leaking secrets through timing side channels. It is a stdlib-only Go port of
@@ -23,11 +23,11 @@ package exists so that the safe comparison is a single obvious call.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/timingsafe"
+import "goported.com/express/timingsafe"
 ```
 
 ## Usage
@@ -63,7 +63,7 @@ false
 `ErrLengthMismatch`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/timingsafe).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/timingsafe).
 
 ## Deviations from upstream
 
@@ -72,6 +72,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

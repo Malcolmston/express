@@ -3,7 +3,7 @@ package cuid_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/cuid"
+	"goported.com/express/cuid"
 )
 
 // ExampleNew generates a collision-resistant unique identifier of the default

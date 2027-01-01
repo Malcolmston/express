@@ -1,6 +1,6 @@
 # base32 — encodes and decodes byte data using the RFC 4648 base32 alphabet
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/base32.svg)](https://pkg.go.dev/github.com/malcolmston/express/base32)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/base32.svg)](https://pkg.go.dev/goported.com/express/base32)
 
 Package base32 encodes and decodes byte data using the RFC 4648 base32
 alphabet, providing a small convenience wrapper over the standard library's
@@ -21,11 +21,11 @@ case sensitivity and punctuation that make base64 fragile in those settings.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/base32"
+import "goported.com/express/base32"
 ```
 
 ## Usage
@@ -57,7 +57,7 @@ hi
 | `func EncodeNoPadding(data []byte) string` | EncodeNoPadding encodes data without the "=" padding characters. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/base32).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/base32).
 
 ## Deviations from upstream
 
@@ -66,6 +66,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

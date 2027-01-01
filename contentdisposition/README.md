@@ -1,6 +1,6 @@
 # contentdisposition — creates and parses HTTP Content-Disposition headers
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/contentdisposition.svg)](https://pkg.go.dev/github.com/malcolmston/express/contentdisposition)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/contentdisposition.svg)](https://pkg.go.dev/goported.com/express/contentdisposition)
 
 Package contentdisposition creates and parses HTTP Content-Disposition
 headers. It is a port of the npm content-disposition package using only the Go
@@ -18,11 +18,11 @@ the disposition type and filename a peer sent.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/contentdisposition"
+import "goported.com/express/contentdisposition"
 ```
 
 ## Usage
@@ -80,7 +80,7 @@ attachment report.pdf
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/contentdisposition).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/contentdisposition).
 
 ## Deviations from upstream
 
@@ -89,6 +89,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

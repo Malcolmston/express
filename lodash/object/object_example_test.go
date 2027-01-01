@@ -3,7 +3,7 @@ package object_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/lodash/object"
+	"goported.com/express/lodash/object"
 )
 
 // ExampleGet demonstrates reading a deeply nested value by a single

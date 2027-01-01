@@ -1,6 +1,6 @@
 # etag — creates HTTP entity tags, a port of the npm "etag" package
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/etag.svg)](https://pkg.go.dev/github.com/malcolmston/express/etag)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/etag.svg)](https://pkg.go.dev/goported.com/express/etag)
 
 Package etag creates HTTP entity tags, a port of the npm "etag" package.
 
@@ -14,11 +14,11 @@ body.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/etag"
+import "goported.com/express/etag"
 ```
 
 ## Usage
@@ -46,7 +46,7 @@ modtime := time.Unix(1, 0).UTC()
 | `func GenerateStat(size int64, modtime time.Time, weak bool) string` | GenerateStat computes a stat-based entity tag from a resource's size and modification time. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/etag).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/etag).
 
 ## Deviations from upstream
 
@@ -55,6 +55,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -3,7 +3,7 @@ package contenttype_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/contenttype"
+	"goported.com/express/contenttype"
 )
 
 // ExampleParse decodes a Content-Type header value into its media type and

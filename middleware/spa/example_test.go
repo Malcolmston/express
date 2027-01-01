@@ -7,8 +7,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/spa"
+	"goported.com/express"
+	"goported.com/express/middleware/spa"
 )
 
 // ExampleNew demonstrates serving a single-page application build with a

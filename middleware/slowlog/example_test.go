@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/slowlog"
+	"goported.com/express"
+	"goported.com/express/middleware/slowlog"
 )
 
 // ExampleNew demonstrates the slow-request logger flagging a handler that

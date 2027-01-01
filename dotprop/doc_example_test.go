@@ -3,7 +3,7 @@ package dotprop_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/dotprop"
+	"goported.com/express/dotprop"
 )
 
 // ExampleGet reads a value from deep inside a tree of maps by a single dotted

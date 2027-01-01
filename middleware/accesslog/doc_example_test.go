@@ -6,8 +6,8 @@ import (
 	"net/http/httptest"
 	"strings"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/accesslog"
+	"goported.com/express"
+	"goported.com/express/middleware/accesslog"
 )
 
 // ExampleNew demonstrates capturing Apache combined-format access logs into a

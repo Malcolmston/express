@@ -22,7 +22,7 @@ package shortid_test
 import (
 	"testing"
 
-	"github.com/malcolmston/express/shortid"
+	"goported.com/express/shortid"
 )
 
 // TestParityIsValidTrue mirrors is-valid.test.js "should find these valid".

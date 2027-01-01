@@ -47,7 +47,7 @@ import (
 	"crypto/rand"
 	"encoding/hex"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // DefaultHeader is the header used when none is configured.

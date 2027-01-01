@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/csp"
+	"goported.com/express"
+	"goported.com/express/middleware/csp"
 )
 
 // Example builds a Content-Security-Policy middleware from a directive map and

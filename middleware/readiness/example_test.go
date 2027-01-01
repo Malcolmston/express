@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/readiness"
+	"goported.com/express"
+	"goported.com/express/middleware/readiness"
 )
 
 // ExampleNew wires the readiness probe into an application and drives it with

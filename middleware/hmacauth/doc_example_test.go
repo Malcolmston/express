@@ -6,8 +6,8 @@ import (
 	"net/http/httptest"
 	"strings"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/hmacauth"
+	"goported.com/express"
+	"goported.com/express/middleware/hmacauth"
 )
 
 // Example wires the hmacauth middleware into an express application and drives

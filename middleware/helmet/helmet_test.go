@@ -5,7 +5,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 func serve(t *testing.T, h express.Handler, tweak func(*express.Application)) *httptest.ResponseRecorder {

@@ -3,7 +3,7 @@ package ulid_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/ulid"
+	"goported.com/express/ulid"
 )
 
 // ExampleNewWithEntropy builds a ULID deterministically from an explicit

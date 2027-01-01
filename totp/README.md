@@ -1,6 +1,6 @@
 # totp — implements time-based one-time passwords as defined in RFC 6238
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/totp.svg)](https://pkg.go.dev/github.com/malcolmston/express/totp)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/totp.svg)](https://pkg.go.dev/goported.com/express/totp)
 
 Package totp implements time-based one-time passwords as defined in RFC 6238,
 the short numeric codes that authenticator apps such as Google Authenticator,
@@ -24,11 +24,11 @@ same code with no network round trip.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/totp"
+import "goported.com/express/totp"
 ```
 
 ## Usage
@@ -80,7 +80,7 @@ secret := "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ"
 `ErrInvalidSecret`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/totp).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/totp).
 
 ## Deviations from upstream
 
@@ -89,6 +89,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

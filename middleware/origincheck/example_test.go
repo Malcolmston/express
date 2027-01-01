@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/origincheck"
+	"goported.com/express"
+	"goported.com/express/middleware/origincheck"
 )
 
 // ExampleNew demonstrates guarding a state-changing route with the origin-check

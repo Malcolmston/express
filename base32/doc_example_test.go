@@ -3,7 +3,7 @@ package base32_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/base32"
+	"goported.com/express/base32"
 )
 
 // ExampleEncode encodes raw bytes into the canonical padded RFC 4648 base32

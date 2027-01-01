@@ -42,7 +42,7 @@ package methodallow
 import (
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Options configures the method-allow middleware.

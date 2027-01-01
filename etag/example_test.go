@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/malcolmston/express/etag"
+	"goported.com/express/etag"
 )
 
 // ExampleGenerate shows the common case of deriving a strong entity tag from a

@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/originagentcluster"
+	"goported.com/express"
+	"goported.com/express/middleware/originagentcluster"
 )
 
 // ExampleNew shows how to install the Origin-Agent-Cluster middleware on an

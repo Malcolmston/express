@@ -3,7 +3,7 @@ package titlecase_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/titlecase"
+	"goported.com/express/titlecase"
 )
 
 // ExampleTitleCase capitalizes the significant words of a plain phrase while

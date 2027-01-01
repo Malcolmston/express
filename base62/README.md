@@ -1,6 +1,6 @@
 # base62 — standard-library-only Go implementation of Base62 encoding, the alphanumeric (0-9, A-Z
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/base62.svg)](https://pkg.go.dev/github.com/malcolmston/express/base62)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/base62.svg)](https://pkg.go.dev/goported.com/express/base62)
 
 Package base62 is a standard-library-only Go implementation of Base62
 encoding, the alphanumeric (0-9, A-Z, a-z) binary-to-text scheme used by URL
@@ -18,11 +18,11 @@ deterministic, and depends only on the standard library.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/base62"
+import "goported.com/express/base62"
 ```
 
 ## Usage
@@ -67,7 +67,7 @@ true
 `ErrInvalidCharacter`, `ErrOverflow`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/base62).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/base62).
 
 ## Deviations from upstream
 
@@ -76,6 +76,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

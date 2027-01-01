@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/nonce"
+	"goported.com/express"
+	"goported.com/express/middleware/nonce"
 )
 
 // ExampleNew installs the nonce middleware and demonstrates that a fresh token

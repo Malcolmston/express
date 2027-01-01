@@ -45,7 +45,7 @@ import (
 	"bytes"
 	"io"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // New returns middleware that buffers the full request body into a []byte and

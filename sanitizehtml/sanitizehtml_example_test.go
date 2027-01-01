@@ -3,7 +3,7 @@ package sanitizehtml_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/sanitizehtml"
+	"goported.com/express/sanitizehtml"
 )
 
 // ExampleSanitize demonstrates cleaning an untrusted HTML fragment with the

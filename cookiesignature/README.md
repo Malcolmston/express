@@ -1,6 +1,6 @@
 # cookiesignature — signs and verifies cookie values using HMAC-SHA256
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/cookiesignature.svg)](https://pkg.go.dev/github.com/malcolmston/express/cookiesignature)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/cookiesignature.svg)](https://pkg.go.dev/goported.com/express/cookiesignature)
 [![Parity](https://img.shields.io/badge/parity-100%25-brightgreen)](https://github.com/malcolmston/go/tree/main/parity/express/nested/cookiesignature)
 
 Package cookiesignature signs and verifies cookie values using HMAC-SHA256,
@@ -22,11 +22,11 @@ remember-me cookies.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/cookiesignature"
+import "goported.com/express/cookiesignature"
 ```
 
 ## Usage
@@ -58,7 +58,7 @@ false
 | `func Unsign(signed, secret string) (string, bool)` | Unsign verifies a signed value produced by Sign against secret. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/cookiesignature).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/cookiesignature).
 
 ## Measured parity
 
@@ -83,6 +83,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

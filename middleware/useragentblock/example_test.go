@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/useragentblock"
+	"goported.com/express"
+	"goported.com/express/middleware/useragentblock"
 )
 
 // Example builds the useragentblock middleware with a deny-list and runs two

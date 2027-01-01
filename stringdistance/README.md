@@ -1,6 +1,6 @@
 # stringdistance — standard-library-only Go collection of the string similarity and edit-distance
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/stringdistance.svg)](https://pkg.go.dev/github.com/malcolmston/express/stringdistance)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/stringdistance.svg)](https://pkg.go.dev/goported.com/express/stringdistance)
 
 Package stringdistance is a standard-library-only Go collection of the string
 similarity and edit-distance algorithms distributed on npm as leven,
@@ -24,11 +24,11 @@ standard library.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/stringdistance"
+import "goported.com/express/stringdistance"
 ```
 
 ## Usage
@@ -83,7 +83,7 @@ name, score := stringdistance.ClosestMatch("healthz", []string{"/health", "/metr
 `ErrLengthMismatch`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/stringdistance).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/stringdistance).
 
 ## Deviations from upstream
 
@@ -92,6 +92,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

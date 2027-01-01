@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/circuitbreaker"
+	"goported.com/express"
+	"goported.com/express/middleware/circuitbreaker"
 )
 
 func TestTripsAfterThreshold(t *testing.T) {

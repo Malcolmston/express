@@ -43,7 +43,7 @@ package requestcounter
 import (
 	"sync/atomic"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // New returns request-counting middleware together with an accessor that

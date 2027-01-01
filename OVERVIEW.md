@@ -117,7 +117,7 @@ package main
 import (
 	"log"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 func main() {
@@ -139,7 +139,7 @@ package main
 import (
 	"log"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 func main() {
@@ -180,9 +180,9 @@ import (
 	"log"
 	"time"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/cors"
-	"github.com/malcolmston/express/middleware/ratelimit"
+	"goported.com/express"
+	"goported.com/express/middleware/cors"
+	"goported.com/express/middleware/ratelimit"
 )
 
 func main() {

@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/sanitize"
+	"goported.com/express"
+	"goported.com/express/middleware/sanitize"
 )
 
 // Example demonstrates the sanitize middleware cleaning a query parameter that

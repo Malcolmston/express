@@ -3,7 +3,7 @@ package wordwrap_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/wordwrap"
+	"goported.com/express/wordwrap"
 )
 
 // ExampleWrap reflows a sentence so that no line exceeds the chosen width. With

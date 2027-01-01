@@ -1,6 +1,6 @@
 # datefns — ports the most commonly used helpers from the npm package date-fns
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/lodash/datefns.svg)](https://pkg.go.dev/github.com/malcolmston/express/lodash/datefns)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/lodash/datefns.svg)](https://pkg.go.dev/goported.com/express/lodash/datefns)
 
 Package datefns ports the most commonly used helpers from the npm package
 date-fns (https://date-fns.org) to Go's standard time.Time. It covers the four
@@ -23,11 +23,11 @@ hand-writing AddDate offsets and Go reference-layout strings at every use.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/lodash/datefns"
+import "goported.com/express/lodash/datefns"
 ```
 
 ## Usage
@@ -147,7 +147,7 @@ t := time.Date(2021, time.March, 17, 8, 5, 9, 0, time.UTC)
 | `func TranslateLayout(layout string) string` | TranslateLayout converts a date-fns style layout string into Go's reference-time layout. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/lodash/datefns).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/lodash/datefns).
 
 ## Deviations from upstream
 
@@ -156,6 +156,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

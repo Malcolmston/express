@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/malcolmston/express/httperrors"
+	"goported.com/express/httperrors"
 )
 
 // Accepts returns the best match among the offered types for the request's

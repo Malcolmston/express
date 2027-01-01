@@ -3,7 +3,7 @@ package typeis_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/typeis"
+	"goported.com/express/typeis"
 )
 
 // ExampleIs tests a concrete Content-Type against a candidate. The candidate

@@ -4,8 +4,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/ipallowlist"
+	"goported.com/express"
+	"goported.com/express/middleware/ipallowlist"
 )
 
 func newApp() *express.Application {

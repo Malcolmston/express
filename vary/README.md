@@ -1,6 +1,6 @@
 # vary — manipulates the HTTP Vary response header
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/vary.svg)](https://pkg.go.dev/github.com/malcolmston/express/vary)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/vary.svg)](https://pkg.go.dev/goported.com/express/vary)
 
 Package vary manipulates the HTTP Vary response header. It is a
 standard-library-only Go port of the npm "vary" package, the small helper
@@ -22,11 +22,11 @@ given, so the result is stable and predictable.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/vary"
+import "goported.com/express/vary"
 ```
 
 ## Usage
@@ -54,7 +54,7 @@ Accept-Encoding, Accept-Language <nil>
 | `func Vary(h http.Header, field ...string)` | Vary appends the given field(s) to the Vary header of h, mutating it in place. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/vary).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/vary).
 
 ## Deviations from upstream
 
@@ -63,6 +63,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

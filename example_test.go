@@ -6,7 +6,7 @@ import (
 	"net/http/httptest"
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Example builds a small but complete application and drives one request

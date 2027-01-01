@@ -3,7 +3,7 @@ package flat_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/flat"
+	"goported.com/express/flat"
 )
 
 // ExampleFlatten collapses a nested map into a single-level map whose keys are

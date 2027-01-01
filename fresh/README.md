@@ -1,6 +1,6 @@
 # fresh — implements HTTP response freshness testing, a port of the npm "fresh" package
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/fresh.svg)](https://pkg.go.dev/github.com/malcolmston/express/fresh)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/fresh.svg)](https://pkg.go.dev/goported.com/express/fresh)
 
 Package fresh implements HTTP response freshness testing, a port of the npm
 "fresh" package. It determines whether a cached response is still fresh
@@ -18,11 +18,11 @@ should be sent. This mirrors the conditional-request handling described in RFC
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/fresh"
+import "goported.com/express/fresh"
 ```
 
 ## Usage
@@ -53,7 +53,7 @@ true
 | `func Fresh(reqHeaders, resHeaders http.Header) bool` | Fresh reports whether a response is fresh given the request headers and the response headers. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/fresh).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/fresh).
 
 ## Deviations from upstream
 
@@ -62,6 +62,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

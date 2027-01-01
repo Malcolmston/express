@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/dnsprefetch"
+	"goported.com/express"
+	"goported.com/express/middleware/dnsprefetch"
 )
 
 // Example mounts the dnsprefetch middleware with prefetching enabled and shows

@@ -3,7 +3,7 @@ package filesize_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/filesize"
+	"goported.com/express/filesize"
 )
 
 // ExampleFileSize renders a raw byte count with the default options, which use

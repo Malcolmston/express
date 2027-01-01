@@ -42,7 +42,7 @@
 // responsibility for a valid token on the caller.
 package crossoriginopener
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // Options configures the crossoriginopener middleware. The zero value is usable
 // and yields Cross-Origin-Opener-Policy: same-origin.

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"regexp"
 
-	"github.com/malcolmston/express/escaperegexp"
+	"goported.com/express/escaperegexp"
 )
 
 // ExampleEscapeRegExp shows how a string containing regex metacharacters is

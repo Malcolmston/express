@@ -39,7 +39,7 @@
 // middleware for all valid inputs.
 package permittedcrossdomain
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // Options configures the permittedcrossdomain middleware. The zero value is
 // usable and yields X-Permitted-Cross-Domain-Policies: none.

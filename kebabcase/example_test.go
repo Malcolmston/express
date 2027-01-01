@@ -3,7 +3,7 @@ package kebabcase_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/kebabcase"
+	"goported.com/express/kebabcase"
 )
 
 // This example shows the core behavior of KebabCase on a mixed-casing input.

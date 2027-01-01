@@ -43,7 +43,7 @@ package apikey
 import (
 	"crypto/subtle"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Options configures the API-key middleware.

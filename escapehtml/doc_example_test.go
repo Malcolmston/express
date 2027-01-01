@@ -3,7 +3,7 @@ package escapehtml_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/escapehtml"
+	"goported.com/express/escapehtml"
 )
 
 // ExampleEscape rewrites the five HTML-significant characters into their entity

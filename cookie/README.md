@@ -1,6 +1,6 @@
 # cookie — parses and serializes HTTP cookie headers
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/cookie.svg)](https://pkg.go.dev/github.com/malcolmston/express/cookie)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/cookie.svg)](https://pkg.go.dev/goported.com/express/cookie)
 
 Package cookie parses and serializes HTTP cookie headers, a port of the npm
 "cookie" package that Express and cookie-parser use to read the Cookie request
@@ -20,11 +20,11 @@ to a path without hand-assembling the syntax and risking a malformed header.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/cookie"
+import "goported.com/express/cookie"
 ```
 
 ## Usage
@@ -65,7 +65,7 @@ sid=a%20b%2Bc; Path=/; Max-Age=3600; HttpOnly
 | `Options` | Options holds the attributes used when serializing a cookie. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/cookie).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/cookie).
 
 ## Deviations from upstream
 
@@ -74,6 +74,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

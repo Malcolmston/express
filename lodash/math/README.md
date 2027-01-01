@@ -1,6 +1,6 @@
 # math — ports the "Math" and "Number" category functions of the npm lodash library to Go
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/lodash/math.svg)](https://pkg.go.dev/github.com/malcolmston/express/lodash/math)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/lodash/math.svg)](https://pkg.go.dev/goported.com/express/lodash/math)
 
 Package math ports the "Math" and "Number" category functions of the npm
 lodash library to Go, implemented with generics and depending only on the
@@ -23,11 +23,11 @@ forcing everything through float64 and back.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/lodash/math"
+import "goported.com/express/lodash/math"
 ```
 
 ## Usage
@@ -86,7 +86,7 @@ Grace
 | `Number` | Number is the set of built-in numeric types (and named types derived from them) that the helpers in this package operate on. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/lodash/math).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/lodash/math).
 
 ## Deviations from upstream
 
@@ -95,6 +95,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

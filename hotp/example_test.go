@@ -3,7 +3,7 @@ package hotp_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/hotp"
+	"goported.com/express/hotp"
 )
 
 // ExampleGenerate derives an RFC 4226 one-time password from a shared secret

@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/healthcheck"
+	"goported.com/express"
+	"goported.com/express/middleware/healthcheck"
 )
 
 // Example mounts the healthcheck middleware on an express application and probes

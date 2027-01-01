@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/malcolmston/express/randomstring"
+	"goported.com/express/randomstring"
 )
 
 // ExampleGenerate draws a random string of a requested length from a named

@@ -5,8 +5,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/tokenheader"
+	"goported.com/express"
+	"goported.com/express/middleware/tokenheader"
 )
 
 // ExampleNew demonstrates guarding a route with a custom API-key header. It

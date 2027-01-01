@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/malcolmston/express/retry"
+	"goported.com/express/retry"
 )
 
 // ExampleDo retries a failing operation until it succeeds. The supplied function

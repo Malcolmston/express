@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/pagination"
+	"goported.com/express"
+	"goported.com/express/middleware/pagination"
 )
 
 // ExampleNew shows how a list endpoint consumes parsed paging parameters. The

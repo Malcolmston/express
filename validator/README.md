@@ -1,6 +1,6 @@
 # validator — provides lightweight, fluent input validation for express handlers
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/validator.svg)](https://pkg.go.dev/github.com/malcolmston/express/validator)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/validator.svg)](https://pkg.go.dev/goported.com/express/validator)
 
 Package validator provides lightweight, fluent input validation for express
 handlers, in the spirit of the npm "express-validator" package. Instead of
@@ -24,11 +24,11 @@ that reads much like the express-validator DSL it emulates.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/validator"
+import "goported.com/express/validator"
 ```
 
 ## Usage
@@ -104,7 +104,7 @@ validation failed: email is required; name is required
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/validator).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/validator).
 
 ## Deviations from upstream
 
@@ -113,6 +113,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

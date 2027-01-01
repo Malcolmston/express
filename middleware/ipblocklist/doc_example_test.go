@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/ipblocklist"
+	"goported.com/express"
+	"goported.com/express/middleware/ipblocklist"
 )
 
 // Example demonstrates denying a set of clients while leaving the endpoint open

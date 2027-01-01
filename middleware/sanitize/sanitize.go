@@ -45,7 +45,7 @@ package sanitize
 import (
 	"regexp"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // tagPattern matches an HTML/XML tag, e.g. <script> or </div>.

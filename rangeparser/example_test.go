@@ -3,7 +3,7 @@ package rangeparser_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/rangeparser"
+	"goported.com/express/rangeparser"
 )
 
 // ExampleParse resolves a simple byte range against a known resource size. The

@@ -3,7 +3,7 @@ package cryptorandomstring_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/cryptorandomstring"
+	"goported.com/express/cryptorandomstring"
 )
 
 // ExampleHex generates a cryptographically strong random hex string of the

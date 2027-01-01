@@ -6,8 +6,8 @@ import (
 	"net/http/httptest"
 	"time"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/expires"
+	"goported.com/express"
+	"goported.com/express/middleware/expires"
 )
 
 // Example demonstrates stamping responses with an Expires header a fixed

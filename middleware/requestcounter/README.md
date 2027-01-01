@@ -1,6 +1,6 @@
 # requestcounter — provides middleware that maintains a per-process sequential counter of the total number
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/requestcounter.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/requestcounter)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/requestcounter.svg)](https://pkg.go.dev/goported.com/express/middleware/requestcounter)
 
 Package requestcounter provides middleware that maintains a per-process
 sequential counter of the total number of requests handled. It is the express
@@ -21,11 +21,11 @@ resets to zero on restart and is not shared across instances.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/requestcounter"
+import "goported.com/express/middleware/requestcounter"
 ```
 
 ## Usage
@@ -59,7 +59,7 @@ handler, count := requestcounter.New()
 | `func New() (express.Handler, func() int64)` | New returns request-counting middleware together with an accessor that reports the number of requests observed so far. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/requestcounter).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/requestcounter).
 
 ## Deviations from upstream
 
@@ -68,6 +68,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

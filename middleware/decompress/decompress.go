@@ -45,7 +45,7 @@ import (
 	"io"
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // gzipBody couples the gzip.Reader with the underlying body so both are closed.

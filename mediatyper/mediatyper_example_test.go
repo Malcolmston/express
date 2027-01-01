@@ -3,7 +3,7 @@ package mediatyper_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/mediatyper"
+	"goported.com/express/mediatyper"
 )
 
 // ExampleParse shows how a full media type string is broken into its parts.

@@ -51,7 +51,7 @@ import (
 	"encoding/base64"
 	"fmt"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // ContextKey is the key under which the generated nonce is stored on the

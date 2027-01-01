@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/vhost"
+	"goported.com/express"
+	"goported.com/express/middleware/vhost"
 )
 
 // ExampleNew wires the virtual-host middleware into an express application and

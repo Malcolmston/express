@@ -44,7 +44,7 @@
 // or challenge header, and delegates every validity decision to Verify.
 package tokenheader
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // Options configures the token-header middleware.
 type Options struct {

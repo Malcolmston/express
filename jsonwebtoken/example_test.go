@@ -3,7 +3,7 @@ package jsonwebtoken_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/jsonwebtoken"
+	"goported.com/express/jsonwebtoken"
 )
 
 // ExampleSign signs a set of claims and then verifies the resulting token to

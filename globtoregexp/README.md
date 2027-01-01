@@ -1,6 +1,6 @@
 # globtoregexp — converts glob patterns into regular expressions
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/globtoregexp.svg)](https://pkg.go.dev/github.com/malcolmston/express/globtoregexp)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/globtoregexp.svg)](https://pkg.go.dev/goported.com/express/globtoregexp)
 
 Package globtoregexp converts glob patterns into regular expressions. It is a
 faithful port of the npm package glob-to-regexp, translating shell-style glob
@@ -17,11 +17,11 @@ for finer control over extended syntax, globstar behavior, and RegExp flags.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/globtoregexp"
+import "goported.com/express/globtoregexp"
 ```
 
 ## Usage
@@ -61,7 +61,7 @@ true
 | `Options` | Options configures how a glob pattern is converted to a regular expression. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/globtoregexp).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/globtoregexp).
 
 ## Deviations from upstream
 
@@ -70,6 +70,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

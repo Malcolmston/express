@@ -4,8 +4,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/origincheck"
+	"goported.com/express"
+	"goported.com/express/middleware/origincheck"
 )
 
 func newApp(optional bool) *express.Application {

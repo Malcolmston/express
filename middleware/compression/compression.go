@@ -53,7 +53,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // DefaultMinLength is the smallest response body (in bytes) that is compressed

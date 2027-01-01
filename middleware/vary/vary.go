@@ -43,7 +43,7 @@
 // header directly with res.Vary or res.Append.
 package vary
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // Options configures the vary middleware.
 type Options struct {

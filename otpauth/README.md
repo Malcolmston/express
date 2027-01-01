@@ -1,6 +1,6 @@
 # otpauth — builds and parses otpauth:// key URIs
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/otpauth.svg)](https://pkg.go.dev/github.com/malcolmston/express/otpauth)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/otpauth.svg)](https://pkg.go.dev/goported.com/express/otpauth)
 [![Parity](https://img.shields.io/badge/parity-100%25-brightgreen)](https://github.com/malcolmston/go/tree/main/parity/express/nested/otpauth)
 
 Package otpauth builds and parses otpauth:// key URIs, a stdlib-only Go port
@@ -22,11 +22,11 @@ The Type field selects between them, defaulting to "totp" when left empty.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/otpauth"
+import "goported.com/express/otpauth"
 ```
 
 ## Usage
@@ -90,7 +90,7 @@ c := otpauth.Config{
 `ErrInvalidSecret`, `ErrUnsupportedAlgorithm`, `ErrUnsupportedType`, `ErrInvalidURI`, `ErrMissingSecret`, `ErrMissingCounter`, `ErrInvalidDigits`, `ErrInvalidPeriod`, `ErrInvalidAlgorithm`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/otpauth).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/otpauth).
 
 ## Measured parity
 
@@ -116,6 +116,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

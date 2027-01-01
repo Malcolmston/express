@@ -1,6 +1,6 @@
 # flash — implements one-time "flash" messages backed by the express session
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/flash.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/flash)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/flash.svg)](https://pkg.go.dev/goported.com/express/middleware/flash)
 
 Package flash implements one-time "flash" messages backed by the express
 session. It is a stdlib-only port of the Node "connect-flash" middleware (the
@@ -22,11 +22,11 @@ second time. Messages are grouped by a free-form category string (for example
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/flash"
+import "goported.com/express/middleware/flash"
 ```
 
 ## Usage
@@ -85,7 +85,7 @@ second read empty: true
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/flash).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/flash).
 
 ## Deviations from upstream
 
@@ -94,6 +94,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 func TestRecoversPanic(t *testing.T) {

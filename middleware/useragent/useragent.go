@@ -50,7 +50,7 @@ package useragent
 import (
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Key is the request value key under which the parsed UserAgent is stored.

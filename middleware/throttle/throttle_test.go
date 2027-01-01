@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/throttle"
+	"goported.com/express"
+	"goported.com/express/middleware/throttle"
 )
 
 // ExampleNew demonstrates the token-bucket rate limiter guarding a route. It

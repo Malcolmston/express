@@ -7,8 +7,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/panicjson"
+	"goported.com/express"
+	"goported.com/express/middleware/panicjson"
 )
 
 // ExampleNew demonstrates using the panic-recovery middleware as an outer safety

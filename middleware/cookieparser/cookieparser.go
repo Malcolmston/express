@@ -43,7 +43,7 @@ package cookieparser
 import (
 	"net/url"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // contextKey is the key under which the parsed cookie map is stored on the

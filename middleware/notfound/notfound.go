@@ -38,7 +38,7 @@ package notfound
 import (
 	"net/http"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Options configures the notfound handler.

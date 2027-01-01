@@ -1,6 +1,6 @@
 # ansi — standard-library-only Go port of the popular npm terminal styling library chalk
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/ansi.svg)](https://pkg.go.dev/github.com/malcolmston/express/ansi)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/ansi.svg)](https://pkg.go.dev/goported.com/express/ansi)
 
 Package ansi is a standard-library-only Go port of the popular npm terminal
 styling library chalk (https://www.npmjs.com/package/chalk), which Node CLIs
@@ -22,11 +22,11 @@ extended without interfering across call sites.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/ansi"
+import "goported.com/express/ansi"
 ```
 
 ## Usage
@@ -120,7 +120,7 @@ fmt.Printf("%q\n", ansi.Hex("#ff8800", "warn"))
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/ansi).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/ansi).
 
 ## Deviations from upstream
 
@@ -129,6 +129,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

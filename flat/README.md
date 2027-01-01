@@ -1,6 +1,6 @@
 # flat — flattens nested maps into single-depth maps with delimited keys and unflattens them
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/flat.svg)](https://pkg.go.dev/github.com/malcolmston/express/flat)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/flat.svg)](https://pkg.go.dev/goported.com/express/flat)
 
 Package flat flattens nested maps into single-depth maps with delimited keys
 and unflattens them back, mirroring the npm "flat" library.
@@ -14,11 +14,11 @@ that only accepts string keys and scalar values.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/flat"
+import "goported.com/express/flat"
 ```
 
 ## Usage
@@ -56,7 +56,7 @@ map[a/b:1]
 `DefaultDelimiter`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/flat).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/flat).
 
 ## Deviations from upstream
 
@@ -65,6 +65,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

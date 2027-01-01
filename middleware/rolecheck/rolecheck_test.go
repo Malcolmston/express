@@ -5,8 +5,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/rolecheck"
+	"goported.com/express"
+	"goported.com/express/middleware/rolecheck"
 )
 
 func newApp(roles []string) *express.Application {

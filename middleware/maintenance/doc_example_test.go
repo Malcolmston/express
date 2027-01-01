@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/maintenance"
+	"goported.com/express"
+	"goported.com/express/middleware/maintenance"
 )
 
 // ExampleNew demonstrates gating an express application behind the maintenance

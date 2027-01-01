@@ -53,7 +53,7 @@ import (
 	"net/http"
 	"regexp"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // DefaultParam is the query-string parameter inspected for the callback name.

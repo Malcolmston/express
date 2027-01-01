@@ -44,7 +44,7 @@
 // value bag: pair it with whatever authentication middleware populates that bag.
 package requireauth
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // Options configures the require-auth middleware.
 type Options struct {

@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/malcolmston/express/encodeurl"
-	"github.com/malcolmston/express/etag"
-	"github.com/malcolmston/express/statuses"
+	"goported.com/express/encodeurl"
+	"goported.com/express/etag"
+	"goported.com/express/statuses"
 )
 
 // Response wraps an http.ResponseWriter and provides chainable Express-style

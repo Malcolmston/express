@@ -1,6 +1,6 @@
 # notfound — provides a terminal handler that responds with 404 Not Found for requests that fall
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/notfound.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/notfound)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/notfound.svg)](https://pkg.go.dev/goported.com/express/middleware/notfound)
 
 Package notfound provides a terminal handler that responds with 404 Not Found
 for requests that fall through the router unmatched. It plays the role of
@@ -18,11 +18,11 @@ error object for API clients that expect machine-readable errors.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/notfound"
+import "goported.com/express/middleware/notfound"
 ```
 
 ## Usage
@@ -64,7 +64,7 @@ Not Found
 | `Options` | Options configures the notfound handler. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/notfound).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/notfound).
 
 ## Deviations from upstream
 
@@ -73,6 +73,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 func do(t *testing.T, h express.Handler) *httptest.ResponseRecorder {

@@ -48,7 +48,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Key is the request value key under which the chosen language is stored.

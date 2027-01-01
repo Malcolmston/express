@@ -3,7 +3,7 @@ package semver_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/semver"
+	"goported.com/express/semver"
 )
 
 // ExampleSatisfies shows the range check that drives dependency resolution:

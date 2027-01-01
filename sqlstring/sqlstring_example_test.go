@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/malcolmston/express/sqlstring"
+	"goported.com/express/sqlstring"
 )
 
 // ExampleEscape turns individual Go values into safely quoted SQL literals.

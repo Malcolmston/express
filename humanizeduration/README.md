@@ -1,6 +1,6 @@
 # humanizeduration — converts a duration in milliseconds into a human readable phrase such as "1 hour" or "1
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/humanizeduration.svg)](https://pkg.go.dev/github.com/malcolmston/express/humanizeduration)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/humanizeduration.svg)](https://pkg.go.dev/goported.com/express/humanizeduration)
 
 Package humanizeduration converts a duration in milliseconds into a human
 readable phrase such as "1 hour" or "1 minute, 1 second". It is a faithful
@@ -18,11 +18,11 @@ third-party dependency. Only the standard library is used.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/humanizeduration"
+import "goported.com/express/humanizeduration"
 ```
 
 ## Usage
@@ -58,7 +58,7 @@ out := humanizeduration.HumanizeOpts(3661000, humanizeduration.Options{
 | `Options` | Options configures how a duration is rendered. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/humanizeduration).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/humanizeduration).
 
 ## Deviations from upstream
 
@@ -67,6 +67,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

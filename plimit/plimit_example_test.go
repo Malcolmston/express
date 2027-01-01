@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"sync/atomic"
 
-	"github.com/malcolmston/express/plimit"
+	"goported.com/express/plimit"
 )
 
 // ExampleLimiter demonstrates bounded fan-out with the non-blocking Go method. We

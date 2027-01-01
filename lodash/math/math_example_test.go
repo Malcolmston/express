@@ -3,7 +3,7 @@ package math_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/lodash/math"
+	"goported.com/express/lodash/math"
 )
 
 // ExampleSum totals the values of an integer slice. Because Sum is generic over

@@ -1,6 +1,6 @@
 # groupby — provides a faithful port of lodash's `groupBy`
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/groupby.svg)](https://pkg.go.dev/github.com/malcolmston/express/groupby)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/groupby.svg)](https://pkg.go.dev/goported.com/express/groupby)
 
 Package groupby provides a faithful port of lodash's `groupBy`. It partitions
 a slice into groups according to a key derived from each element, returning a
@@ -15,11 +15,11 @@ rely on for shaping data before rendering or aggregation.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/groupby"
+import "goported.com/express/groupby"
 ```
 
 ## Usage
@@ -53,7 +53,7 @@ even: [2 4 6]
 | `func GroupBy[T any, K comparable](s []T, key func(T) K) map[K][]T` | GroupBy partitions s into a map keyed by the value returned by key. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/groupby).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/groupby).
 
 ## Deviations from upstream
 
@@ -62,6 +62,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

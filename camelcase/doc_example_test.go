@@ -3,7 +3,7 @@ package camelcase_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/camelcase"
+	"goported.com/express/camelcase"
 )
 
 // ExampleCamelCase converts a delimiter-separated name into camelCase. Spaces,

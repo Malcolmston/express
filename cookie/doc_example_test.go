@@ -3,7 +3,7 @@ package cookie_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/cookie"
+	"goported.com/express/cookie"
 )
 
 // ExampleSerialize builds a Set-Cookie header value from a name, a value, and a

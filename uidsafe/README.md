@@ -1,6 +1,6 @@
 # uidsafe — generates cryptographically secure, URL-safe unique identifiers
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/uidsafe.svg)](https://pkg.go.dev/github.com/malcolmston/express/uidsafe)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/uidsafe.svg)](https://pkg.go.dev/goported.com/express/uidsafe)
 
 Package uidsafe generates cryptographically secure, URL-safe unique
 identifiers. It is a standard-library-only Go port of the npm "uid-safe"
@@ -22,11 +22,11 @@ assuming a one-to-one mapping.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/uidsafe"
+import "goported.com/express/uidsafe"
 ```
 
 ## Usage
@@ -61,7 +61,7 @@ s, err := uidsafe.Bytes(18)
 `DefaultBytes`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/uidsafe).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/uidsafe).
 
 ## Deviations from upstream
 
@@ -70,6 +70,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

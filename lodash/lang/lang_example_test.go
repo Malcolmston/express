@@ -3,7 +3,7 @@ package lang_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/lodash/lang"
+	"goported.com/express/lodash/lang"
 )
 
 // ExampleIsEmpty demonstrates how the IsEmpty predicate classifies a range of

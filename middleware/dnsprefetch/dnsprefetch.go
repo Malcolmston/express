@@ -35,7 +35,7 @@
 // Helmet cousins) when composing a broader hardening layer.
 package dnsprefetch
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // Options configures the dnsprefetch middleware. The zero value is usable and
 // yields X-DNS-Prefetch-Control: off.

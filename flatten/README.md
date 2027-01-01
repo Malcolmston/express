@@ -1,6 +1,6 @@
 # flatten — provides faithful ports of lodash's flatten, flattenDeep, and flattenDepth
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/flatten.svg)](https://pkg.go.dev/github.com/malcolmston/express/flatten)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/flatten.svg)](https://pkg.go.dev/goported.com/express/flatten)
 
 Package flatten provides faithful ports of lodash's flatten, flattenDeep, and
 flattenDepth.
@@ -15,11 +15,11 @@ or unwrapping data that arrived more deeply nested than the consumer wants.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/flatten"
+import "goported.com/express/flatten"
 ```
 
 ## Usage
@@ -49,7 +49,7 @@ nested := []any{1, []any{2, []any{3, []any{4}}}, 5}
 | `func FlattenDepth(s any, depth int) []any` | FlattenDepth recursively flattens a nested value up to depth levels deep, mirroring lodash's flattenDepth. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/flatten).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/flatten).
 
 ## Deviations from upstream
 
@@ -58,6 +58,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

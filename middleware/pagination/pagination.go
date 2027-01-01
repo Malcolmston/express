@@ -41,7 +41,7 @@ package pagination
 import (
 	"strconv"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 const contextKey = "pagination"

@@ -3,7 +3,7 @@ package dotenv_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/dotenv"
+	"goported.com/express/dotenv"
 )
 
 // ExampleBytes parses .env formatted content from a byte slice into a map of

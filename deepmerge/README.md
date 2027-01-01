@@ -1,6 +1,6 @@
 # deepmerge — deeply merges maps, modeled on the npm "deepmerge" package
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/deepmerge.svg)](https://pkg.go.dev/github.com/malcolmston/express/deepmerge)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/deepmerge.svg)](https://pkg.go.dev/goported.com/express/deepmerge)
 
 Package deepmerge deeply merges maps, modeled on the npm "deepmerge" package.
 It recursively combines a target map with a source map, producing a brand new
@@ -19,11 +19,11 @@ the behavior that a shallow copy or a plain map assignment cannot give you.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/deepmerge"
+import "goported.com/express/deepmerge"
 ```
 
 ## Usage
@@ -60,7 +60,7 @@ map[a:1 b:2 nested:map[x:1 y:2]]
 | `Options` | Options configures MergeWith. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/deepmerge).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/deepmerge).
 
 ## Deviations from upstream
 
@@ -69,6 +69,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

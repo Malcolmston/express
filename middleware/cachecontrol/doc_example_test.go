@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/cachecontrol"
+	"goported.com/express"
+	"goported.com/express/middleware/cachecontrol"
 )
 
 // ExampleNew mounts the cache-control middleware with a policy suitable for a

@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/jwtauth"
+	"goported.com/express"
+	"goported.com/express/middleware/jwtauth"
 )
 
 var secret = []byte("test-secret")

@@ -1,6 +1,6 @@
 # querynormalize — provides middleware that normalizes the request query string
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/querynormalize.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/querynormalize)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/querynormalize.svg)](https://pkg.go.dev/goported.com/express/middleware/querynormalize)
 
 Package querynormalize provides middleware that normalizes the request query
 string: it lower-cases parameter keys, trims surrounding whitespace from
@@ -17,11 +17,11 @@ improves cache-key stability and makes downstream query handling predictable.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/querynormalize"
+import "goported.com/express/middleware/querynormalize"
 ```
 
 ## Usage
@@ -55,7 +55,7 @@ a=bob&b=2
 | `func New() express.Handler` | New returns middleware that rewrites req.Raw.URL.RawQuery in normalized form. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/querynormalize).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/querynormalize).
 
 ## Deviations from upstream
 
@@ -64,6 +64,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

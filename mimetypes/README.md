@@ -1,6 +1,6 @@
 # mimetypes — provides MIME type lookups by filename or extension and reverse lookups from MIME type
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/mimetypes.svg)](https://pkg.go.dev/github.com/malcolmston/express/mimetypes)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/mimetypes.svg)](https://pkg.go.dev/goported.com/express/mimetypes)
 [![Parity](https://img.shields.io/badge/parity-100%25-brightgreen)](https://github.com/malcolmston/go/tree/main/parity/express/nested/mimetypes)
 
 Package mimetypes provides MIME type lookups by filename or extension and
@@ -24,11 +24,11 @@ I/O, and are safe for concurrent use.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/mimetypes"
+import "goported.com/express/mimetypes"
 ```
 
 ## Usage
@@ -57,7 +57,7 @@ t, ok := mimetypes.Lookup("archive.unknownext")
 | `func Lookup(pathOrExt string) (string, bool)` | Lookup returns the MIME type for a filename, path, or extension. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/mimetypes).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/mimetypes).
 
 ## Measured parity
 
@@ -82,6 +82,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

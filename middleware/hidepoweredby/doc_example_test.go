@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/hidepoweredby"
+	"goported.com/express"
+	"goported.com/express/middleware/hidepoweredby"
 )
 
 // Example wires the hidepoweredby middleware into an express application and

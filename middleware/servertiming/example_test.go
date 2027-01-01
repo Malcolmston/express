@@ -5,8 +5,8 @@ import (
 	"net/http/httptest"
 	"time"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/servertiming"
+	"goported.com/express"
+	"goported.com/express/middleware/servertiming"
 )
 
 // ExampleNew wires the server-timing middleware into an express application and

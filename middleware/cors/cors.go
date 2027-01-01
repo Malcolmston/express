@@ -57,7 +57,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Options configures the CORS middleware. The zero value is usable and

@@ -6,7 +6,7 @@ import (
 	"regexp"
 	"testing"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 func pathAfter(t *testing.T, h express.Handler, url string) string {

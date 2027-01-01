@@ -47,7 +47,7 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // New returns middleware that rewrites req.Raw.URL.RawQuery in normalized form.

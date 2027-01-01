@@ -1,6 +1,6 @@
 # healthz — provides a minimal liveness endpoint
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/healthz.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/healthz)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/healthz.svg)](https://pkg.go.dev/goported.com/express/middleware/healthz)
 
 Package healthz provides a minimal liveness endpoint. It is a stdlib-only
 analogue of the tiny Node "express-healthcheck" style middleware: a single
@@ -19,11 +19,11 @@ downstream dependencies are reachable before reporting healthy.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/healthz"
+import "goported.com/express/middleware/healthz"
 ```
 
 ## Usage
@@ -65,7 +65,7 @@ body: ok
 | `Options` | Options configures the healthz middleware. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/healthz).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/healthz).
 
 ## Deviations from upstream
 
@@ -74,6 +74,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

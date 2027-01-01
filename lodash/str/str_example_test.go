@@ -3,7 +3,7 @@ package str_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/lodash/str"
+	"goported.com/express/lodash/str"
 )
 
 // ExampleWords shows the word splitter that underpins the case converters. It

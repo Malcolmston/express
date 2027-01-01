@@ -4,7 +4,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/malcolmston/express/httperrors"
+	"goported.com/express/httperrors"
 )
 
 // ExampleNew builds an error from a status code and message. When the message

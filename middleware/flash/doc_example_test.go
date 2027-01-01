@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/flash"
+	"goported.com/express"
+	"goported.com/express/middleware/flash"
 )
 
 // Example demonstrates adding and consuming one-time flash messages within a

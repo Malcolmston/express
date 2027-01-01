@@ -1,6 +1,6 @@
 # proxyaddr — determines the real client address of a request that has passed through one or more
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/proxyaddr.svg)](https://pkg.go.dev/github.com/malcolmston/express/proxyaddr)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/proxyaddr.svg)](https://pkg.go.dev/goported.com/express/proxyaddr)
 
 Package proxyaddr determines the real client address of a request that has
 passed through one or more trusted reverse proxies. It is a Go port of the npm
@@ -20,11 +20,11 @@ trusted, it returns the closest address that is not itself a trusted proxy.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/proxyaddr"
+import "goported.com/express/proxyaddr"
 ```
 
 ## Usage
@@ -74,7 +74,7 @@ trust, err := proxyaddr.Compile([]string{"loopback"})
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/proxyaddr).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/proxyaddr).
 
 ## Deviations from upstream
 
@@ -83,6 +83,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

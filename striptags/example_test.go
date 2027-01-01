@@ -3,7 +3,7 @@ package striptags_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/striptags"
+	"goported.com/express/striptags"
 )
 
 // ExampleStripTags removes every HTML tag while preserving the text between

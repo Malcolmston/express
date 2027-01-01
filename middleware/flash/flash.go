@@ -46,7 +46,7 @@
 // uses, and the in-memory default store preserves the []Message slice as-is.
 package flash
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // sessionKey is the session key under which flash messages are stored.
 const sessionKey = "_flash"

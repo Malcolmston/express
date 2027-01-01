@@ -4,8 +4,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/version"
+	"goported.com/express"
+	"goported.com/express/middleware/version"
 )
 
 func TestVersionEndpoint(t *testing.T) {

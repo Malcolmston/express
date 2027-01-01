@@ -3,7 +3,7 @@ package globtoregexp_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/globtoregexp"
+	"goported.com/express/globtoregexp"
 )
 
 // ExampleGlobToRegExp converts a glob using the package defaults, where both

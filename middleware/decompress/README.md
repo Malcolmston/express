@@ -1,6 +1,6 @@
 # decompress — provides express middleware that transparently decompresses gzip-encoded request bodies
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/decompress.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/decompress)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/decompress.svg)](https://pkg.go.dev/goported.com/express/middleware/decompress)
 
 Package decompress provides express middleware that transparently decompresses
 gzip-encoded request bodies so downstream handlers read plain data. It is the
@@ -20,11 +20,11 @@ the request body, so the body is already inflated by the time they read it.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/decompress"
+import "goported.com/express/middleware/decompress"
 ```
 
 ## Usage
@@ -66,7 +66,7 @@ hello compressed world
 | `func New() express.Handler` | New returns middleware that, when the request's Content-Encoding is gzip, wraps req.Raw.Body in a gzip reader. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/decompress).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/decompress).
 
 ## Deviations from upstream
 
@@ -75,6 +75,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

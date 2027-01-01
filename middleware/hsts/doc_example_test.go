@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/hsts"
+	"goported.com/express"
+	"goported.com/express/middleware/hsts"
 )
 
 // Example wires the hsts middleware into an express application and drives it

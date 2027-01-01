@@ -1,6 +1,6 @@
 # ipaddr — provides parsing and classification of IPv4 and IPv6 addresses
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/ipaddr.svg)](https://pkg.go.dev/github.com/malcolmston/express/ipaddr)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/ipaddr.svg)](https://pkg.go.dev/goported.com/express/ipaddr)
 
 Package ipaddr provides parsing and classification of IPv4 and IPv6 addresses.
 It is a small Go port of a subset of the JavaScript "ipaddr.js" library, built
@@ -19,11 +19,11 @@ methods (Kind, String, Match, Range) mirror the JavaScript instance methods.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/ipaddr"
+import "goported.com/express/ipaddr"
 ```
 
 ## Usage
@@ -72,7 +72,7 @@ false
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/ipaddr).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/ipaddr).
 
 ## Deviations from upstream
 
@@ -81,6 +81,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

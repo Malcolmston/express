@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/xssfilter"
+	"goported.com/express"
+	"goported.com/express/middleware/xssfilter"
 )
 
 // ExampleNew wires the xss-filter middleware into an express application and

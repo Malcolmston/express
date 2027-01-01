@@ -1,6 +1,6 @@
 # util — ports helpers from lodash's "Util" category (cond, stubArray, stubTrue/False/String
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/lodash/util.svg)](https://pkg.go.dev/github.com/malcolmston/express/lodash/util)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/lodash/util.svg)](https://pkg.go.dev/goported.com/express/lodash/util)
 
 Package util ports helpers from lodash's "Util" category (cond, stubArray,
 stubTrue/False/String, toPath and a stepped range) to idiomatic, generic Go.
@@ -21,11 +21,11 @@ gap left by the plain Range helpers.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/lodash/util"
+import "goported.com/express/lodash/util"
 ```
 
 ## Exported surface
@@ -51,7 +51,7 @@ import "github.com/malcolmston/express/lodash/util"
 | `CondPair` | CondPair is a single predicate/transform branch for Cond: When selects the branch and Then produces its result. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/lodash/util).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/lodash/util).
 
 ## Deviations from upstream
 
@@ -60,6 +60,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

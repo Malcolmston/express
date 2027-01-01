@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/permittedcrossdomain"
+	"goported.com/express"
+	"goported.com/express/middleware/permittedcrossdomain"
 )
 
 // ExampleNew shows how to install the X-Permitted-Cross-Domain-Policies

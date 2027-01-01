@@ -48,7 +48,7 @@ package methodoverride
 import (
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // DefaultHeader is the header consulted for the overriding method.

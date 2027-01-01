@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/crossoriginresource"
+	"goported.com/express"
+	"goported.com/express/middleware/crossoriginresource"
 )
 
 // Example mounts the Cross-Origin-Resource-Policy middleware on an express

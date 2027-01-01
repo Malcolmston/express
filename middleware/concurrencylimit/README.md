@@ -1,6 +1,6 @@
 # concurrencylimit — provides express middleware that caps the number of requests processed concurrently
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/concurrencylimit.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/concurrencylimit)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/concurrencylimit.svg)](https://pkg.go.dev/goported.com/express/middleware/concurrencylimit)
 
 Package concurrencylimit provides express middleware that caps the number of
 requests processed concurrently and sheds load once that cap is reached. It is
@@ -21,11 +21,11 @@ endpoints while leaving cheap ones unthrottled.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/concurrencylimit"
+import "goported.com/express/middleware/concurrencylimit"
 ```
 
 ## Usage
@@ -68,7 +68,7 @@ app := express.New()
 | `Options` | Options configures the concurrency limiter. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/concurrencylimit).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/concurrencylimit).
 
 ## Deviations from upstream
 
@@ -77,6 +77,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

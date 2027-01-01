@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/ienoopen"
+	"goported.com/express"
+	"goported.com/express/middleware/ienoopen"
 )
 
 // Example demonstrates mounting the ienoopen middleware globally so that every

@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/errorjson"
+	"goported.com/express"
+	"goported.com/express/middleware/errorjson"
 )
 
 // Example shows how errorjson.New serves as a terminal JSON error handler for an

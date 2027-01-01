@@ -1,6 +1,6 @@
 # querystringlite — faithful port of Node.js's built-in querystring module for flat (non-nested) query
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/querystringlite.svg)](https://pkg.go.dev/github.com/malcolmston/express/querystringlite)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/querystringlite.svg)](https://pkg.go.dev/goported.com/express/querystringlite)
 
 Package querystringlite is a faithful port of Node.js's built-in querystring
 module for flat (non-nested) query strings. It mirrors the querystring.parse,
@@ -18,11 +18,11 @@ where "a`b`" is just a literal key and not a request to build a nested object.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/querystringlite"
+import "goported.com/express/querystringlite"
 ```
 
 ## Usage
@@ -53,7 +53,7 @@ a=1&a=3&b=2
 | `func Unescape(s string) string` | Unescape decodes s the way Node's querystring.unescape does: "+" becomes a space and valid "%XX" sequences are percent-decoded. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/querystringlite).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/querystringlite).
 
 ## Deviations from upstream
 
@@ -62,6 +62,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

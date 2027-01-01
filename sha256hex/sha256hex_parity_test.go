@@ -24,7 +24,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/malcolmston/express/sha256hex"
+	"goported.com/express/sha256hex"
 )
 
 // TestParitySHA256NIST checks the SHA-256 helper against the NIST FIPS 180-4

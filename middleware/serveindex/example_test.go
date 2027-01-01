@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/serveindex"
+	"goported.com/express"
+	"goported.com/express/middleware/serveindex"
 )
 
 // Example demonstrates serveindex rendering an HTML directory listing for a

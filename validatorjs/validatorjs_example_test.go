@@ -3,7 +3,7 @@ package validatorjs_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/validatorjs"
+	"goported.com/express/validatorjs"
 )
 
 // ExampleIsEmail shows the e-mail predicate accepting a well-formed address and

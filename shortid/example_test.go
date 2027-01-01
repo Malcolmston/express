@@ -3,7 +3,7 @@ package shortid_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/shortid"
+	"goported.com/express/shortid"
 )
 
 // ExampleGenerate produces a short, URL-friendly identifier. Because the id

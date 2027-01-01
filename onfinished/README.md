@@ -1,6 +1,6 @@
 # onfinished — registers callbacks that run when an HTTP response finishes
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/onfinished.svg)](https://pkg.go.dev/github.com/malcolmston/express/onfinished)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/onfinished.svg)](https://pkg.go.dev/goported.com/express/onfinished)
 
 Package onfinished registers callbacks that run when an HTTP response
 finishes, mirroring the behavior of the npm on-finished library
@@ -23,11 +23,11 @@ calling Done when the handler returns or the connection is closed.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/onfinished"
+import "goported.com/express/onfinished"
 ```
 
 ## Usage
@@ -81,7 +81,7 @@ status=200 body="hello" finished=true
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/onfinished).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/onfinished).
 
 ## Deviations from upstream
 
@@ -90,6 +90,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

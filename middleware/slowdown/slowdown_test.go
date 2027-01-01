@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/slowdown"
+	"goported.com/express"
+	"goported.com/express/middleware/slowdown"
 )
 
 // ExampleNew shows the slow-down middleware applying a growing delay once a

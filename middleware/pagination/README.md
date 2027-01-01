@@ -1,6 +1,6 @@
 # pagination — provides middleware that parses the common "page" and "limit" query-string parameters
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/pagination.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/pagination)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/pagination.svg)](https://pkg.go.dev/goported.com/express/middleware/pagination)
 
 Package pagination provides middleware that parses the common "page" and
 "limit" query-string parameters into a normalized, bounds-checked Pagination
@@ -18,11 +18,11 @@ passing straight to a database LIMIT/OFFSET clause or slice bounds.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/pagination"
+import "goported.com/express/middleware/pagination"
 ```
 
 ## Usage
@@ -78,7 +78,7 @@ app := express.New()
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/pagination).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/pagination).
 
 ## Deviations from upstream
 
@@ -87,6 +87,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

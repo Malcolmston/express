@@ -1,6 +1,6 @@
 # httperrors — provides an HTTP-aware error type modeled on the npm "http-errors" package
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/httperrors.svg)](https://pkg.go.dev/github.com/malcolmston/express/httperrors)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/httperrors.svg)](https://pkg.go.dev/goported.com/express/httperrors)
 
 Package httperrors provides an HTTP-aware error type modeled on the npm
 "http-errors" package, the module used internally by Express and Koa to build
@@ -23,11 +23,11 @@ the response.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/httperrors"
+import "goported.com/express/httperrors"
 ```
 
 ## Usage
@@ -89,7 +89,7 @@ false
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/httperrors).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/httperrors).
 
 ## Deviations from upstream
 
@@ -98,6 +98,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -3,7 +3,7 @@ package proxyaddr_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/proxyaddr"
+	"goported.com/express/proxyaddr"
 )
 
 // ExampleProxyAddr resolves the real client address of a request that arrived

@@ -3,7 +3,7 @@ package querystringlite_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/querystringlite"
+	"goported.com/express/querystringlite"
 )
 
 // ExampleParse treats the query string as a flat multimap, so a repeated key

@@ -3,7 +3,7 @@ package uidsafe_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/uidsafe"
+	"goported.com/express/uidsafe"
 )
 
 // ExampleBytes generates a URL-safe token from cryptographically random bytes.

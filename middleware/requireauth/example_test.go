@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/requireauth"
+	"goported.com/express"
+	"goported.com/express/middleware/requireauth"
 )
 
 // ExampleNew wires requireauth into an express app behind a toy authentication

@@ -1,6 +1,6 @@
 # encodeurl — encodes a URL to a percent-encoded form while leaving any already-encoded sequences
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/encodeurl.svg)](https://pkg.go.dev/github.com/malcolmston/express/encodeurl)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/encodeurl.svg)](https://pkg.go.dev/goported.com/express/encodeurl)
 
 Package encodeurl encodes a URL to a percent-encoded form while leaving any
 already-encoded sequences intact, a port of the npm "encodeurl" package that
@@ -20,11 +20,11 @@ the caller had already applied.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/encodeurl"
+import "goported.com/express/encodeurl"
 ```
 
 ## Usage
@@ -49,7 +49,7 @@ fmt.Println(encodeurl.Encode("/foo/bar?msg=hello world&x=1%202"))
 | `func Encode(rawurl string) string` | Encode encodes a URL leaving already percent-encoded sequences intact. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/encodeurl).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/encodeurl).
 
 ## Deviations from upstream
 
@@ -58,6 +58,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

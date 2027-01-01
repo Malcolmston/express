@@ -4,8 +4,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/retryafter"
+	"goported.com/express"
+	"goported.com/express/middleware/retryafter"
 )
 
 func TestSetsHeaderOn503(t *testing.T) {

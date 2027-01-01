@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/poweredby"
+	"goported.com/express"
+	"goported.com/express/middleware/poweredby"
 )
 
 // ExampleNew demonstrates setting a custom X-Powered-By response header on

@@ -3,7 +3,7 @@ package pluralize_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/pluralize"
+	"goported.com/express/pluralize"
 )
 
 // ExamplePlural converts singular words to their plural forms. It exercises the

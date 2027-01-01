@@ -58,7 +58,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/malcolmston/express/mimetypes"
+	"goported.com/express/mimetypes"
 )
 
 // The media-type grammar, ported from media-typer 0.3.0 (the module type-is

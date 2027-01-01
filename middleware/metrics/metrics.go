@@ -41,7 +41,7 @@ import (
 	"net/http"
 	"sync"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Metrics holds request counters observed by the middleware.

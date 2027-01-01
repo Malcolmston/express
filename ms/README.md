@@ -1,6 +1,6 @@
 # ms — converts between time durations and human readable strings
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/ms.svg)](https://pkg.go.dev/github.com/malcolmston/express/ms)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/ms.svg)](https://pkg.go.dev/goported.com/express/ms)
 [![Parity](https://img.shields.io/badge/parity-100%25-brightgreen)](https://github.com/malcolmston/go/tree/main/parity/express/nested/ms)
 
 Package ms converts between time durations and human readable strings, modeled
@@ -22,11 +22,11 @@ functions are pure, allocation-light and safe for concurrent use.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/ms"
+import "goported.com/express/ms"
 ```
 
 ## Usage
@@ -57,7 +57,7 @@ fmt.Println(ms.Format(2 * time.Hour))
 | `func Parse(s string) (time.Duration, error)` | Parse converts a human readable duration string such as "2h", "1d", "-1.5h", "100" or "2.5 days" into a time.Duration. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/ms).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/ms).
 
 ## Measured parity
 
@@ -83,6 +83,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -1,6 +1,6 @@
 # statuses — maps between HTTP status codes and their standard reason phrases and classifies codes
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/statuses.svg)](https://pkg.go.dev/github.com/malcolmston/express/statuses)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/statuses.svg)](https://pkg.go.dev/goported.com/express/statuses)
 [![Parity](https://img.shields.io/badge/parity-100%25-brightgreen)](https://github.com/malcolmston/go/tree/main/parity/express/nested/statuses)
 
 Package statuses maps between HTTP status codes and their standard reason
@@ -21,11 +21,11 @@ sent without a body.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/statuses"
+import "goported.com/express/statuses"
 ```
 
 ## Usage
@@ -64,7 +64,7 @@ code, err := statuses.Code("Not Found")
 | `func Message(code int) string` | Message returns the reason phrase for the given status code. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/statuses).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/statuses).
 
 ## Measured parity
 
@@ -90,6 +90,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

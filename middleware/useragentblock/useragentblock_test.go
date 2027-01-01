@@ -4,8 +4,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/useragentblock"
+	"goported.com/express"
+	"goported.com/express/middleware/useragentblock"
 )
 
 func newApp() *express.Application {

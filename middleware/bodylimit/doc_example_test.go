@@ -5,8 +5,8 @@ import (
 	"net/http/httptest"
 	"strings"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/bodylimit"
+	"goported.com/express"
+	"goported.com/express/middleware/bodylimit"
 )
 
 // ExampleNew mounts the body-limit middleware with a tiny 8-byte ceiling in

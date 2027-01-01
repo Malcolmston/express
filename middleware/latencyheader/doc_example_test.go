@@ -5,8 +5,8 @@ import (
 	"net/http/httptest"
 	"time"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/latencyheader"
+	"goported.com/express"
+	"goported.com/express/middleware/latencyheader"
 )
 
 // ExampleNew demonstrates wiring the latency-header middleware into an express

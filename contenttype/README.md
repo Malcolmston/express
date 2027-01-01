@@ -1,6 +1,6 @@
 # contenttype — parses and formats HTTP Content-Type header values
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/contenttype.svg)](https://pkg.go.dev/github.com/malcolmston/express/contenttype)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/contenttype.svg)](https://pkg.go.dev/goported.com/express/contenttype)
 [![Parity](https://img.shields.io/badge/parity-100%25-brightgreen)](https://github.com/malcolmston/go/tree/main/parity/express/nested/contenttype)
 
 Package contenttype parses and formats HTTP Content-Type header values,
@@ -19,11 +19,11 @@ they are convenient to test and to reuse outside of a live HTTP handler.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/contenttype"
+import "goported.com/express/contenttype"
 ```
 
 ## Usage
@@ -71,7 +71,7 @@ application/json; charset=utf-8
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/contenttype).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/contenttype).
 
 ## Measured parity
 
@@ -96,6 +96,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

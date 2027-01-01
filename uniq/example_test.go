@@ -3,7 +3,7 @@ package uniq_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/uniq"
+	"goported.com/express/uniq"
 )
 
 // ExampleUniq removes duplicate values from a slice while preserving the order

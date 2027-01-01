@@ -1,6 +1,6 @@
 # chunk — provides a faithful port of lodash's `chunk` utility using only the Go standard library
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/chunk.svg)](https://pkg.go.dev/github.com/malcolmston/express/chunk)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/chunk.svg)](https://pkg.go.dev/goported.com/express/chunk)
 
 Package chunk provides a faithful port of lodash's `chunk` utility using only
 the Go standard library. In JavaScript, `_.chunk(array, size)` breaks an array
@@ -18,11 +18,11 @@ focus on what each group does.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/chunk"
+import "goported.com/express/chunk"
 ```
 
 ## Usage
@@ -48,7 +48,7 @@ groups := chunk.Chunk([]string{"a", "b", "c", "d"}, 2)
 | `func Chunk[T any](s []T, size int) [][]T` | Chunk splits s into groups of at most size elements. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/chunk).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/chunk).
 
 ## Deviations from upstream
 
@@ -57,6 +57,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

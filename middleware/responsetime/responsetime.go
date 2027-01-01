@@ -44,7 +44,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // HeaderName is the response header carrying the measured duration.

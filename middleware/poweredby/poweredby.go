@@ -37,7 +37,7 @@
 // explicit, custom X-Powered-By value is genuinely wanted.
 package poweredby
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // DefaultValue is used when no Value option is supplied.
 const DefaultValue = "Express"

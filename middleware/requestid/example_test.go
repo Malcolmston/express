@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/requestid"
+	"goported.com/express"
+	"goported.com/express/middleware/requestid"
 )
 
 // ExampleNew registers the request-id middleware into an express application and

@@ -4,8 +4,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/requestcounter"
+	"goported.com/express"
+	"goported.com/express/middleware/requestcounter"
 )
 
 func TestCounts(t *testing.T) {

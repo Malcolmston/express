@@ -5,8 +5,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/basicauth"
+	"goported.com/express"
+	"goported.com/express/middleware/basicauth"
 )
 
 func newApp() *express.Application {

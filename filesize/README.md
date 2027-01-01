@@ -1,6 +1,6 @@
 # filesize — converts a number of bytes into a human readable string
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/filesize.svg)](https://pkg.go.dev/github.com/malcolmston/express/filesize)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/filesize.svg)](https://pkg.go.dev/goported.com/express/filesize)
 [![Parity](https://img.shields.io/badge/parity-100%25-brightgreen)](https://github.com/malcolmston/go/tree/main/parity/express/nested/filesize)
 
 Package filesize converts a number of bytes into a human readable string, a
@@ -15,11 +15,11 @@ match a particular convention.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/filesize"
+import "goported.com/express/filesize"
 ```
 
 ## Usage
@@ -53,7 +53,7 @@ fmt.Println(filesize.FileSizeOpts(1337, filesize.Options{Base: 2}))
 | `Options` | Options configures how a byte count is rendered. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/filesize).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/filesize).
 
 ## Measured parity
 
@@ -78,6 +78,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

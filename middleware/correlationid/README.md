@@ -1,6 +1,6 @@
 # correlationid — provides express middleware that assigns a correlation id to every request so
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/correlationid.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/correlationid)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/correlationid.svg)](https://pkg.go.dev/goported.com/express/middleware/correlationid)
 
 Package correlationid provides express middleware that assigns a correlation
 id to every request so that a single logical operation can be traced as it
@@ -22,11 +22,11 @@ handlers in the chain.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/correlationid"
+import "goported.com/express/middleware/correlationid"
 ```
 
 ## Usage
@@ -75,7 +75,7 @@ response header: fixed-id-123
 `ContextKey`, `DefaultHeader`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/correlationid).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/correlationid).
 
 ## Deviations from upstream
 
@@ -84,6 +84,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

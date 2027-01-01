@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/trailingslash"
+	"goported.com/express"
+	"goported.com/express/middleware/trailingslash"
 )
 
 // ExampleNew demonstrates enforcing a trailing-slash canonicalization policy.

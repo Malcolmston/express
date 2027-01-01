@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/helmet"
+	"goported.com/express"
+	"goported.com/express/middleware/helmet"
 )
 
 // Example wires the helmet middleware into an express application and drives it

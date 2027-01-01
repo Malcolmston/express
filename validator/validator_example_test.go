@@ -5,8 +5,8 @@ import (
 	"net/http/httptest"
 	"strings"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/validator"
+	"goported.com/express"
+	"goported.com/express/validator"
 )
 
 // ExampleSchema_Validate builds a Schema with a required e-mail field and an

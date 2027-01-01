@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/malcolmston/express/vary"
+	"goported.com/express/vary"
 )
 
 // ExampleAppend adds field names to an existing Vary header value and returns

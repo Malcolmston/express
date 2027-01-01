@@ -48,7 +48,7 @@ package errorjson
 import (
 	"net/http"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Options configures the JSON error handler.

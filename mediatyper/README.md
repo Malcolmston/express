@@ -1,6 +1,6 @@
 # mediatyper — parses and formats HTTP media type strings of the form type/subtype+suffix; params
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/mediatyper.svg)](https://pkg.go.dev/github.com/malcolmston/express/mediatyper)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/mediatyper.svg)](https://pkg.go.dev/goported.com/express/mediatyper)
 
 Package mediatyper parses and formats HTTP media type strings of the form
 type/subtype+suffix; params. It is a port of the npm media-typer package (the
@@ -22,11 +22,11 @@ and is safe for concurrent use.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/mediatyper"
+import "goported.com/express/mediatyper"
 ```
 
 ## Usage
@@ -75,7 +75,7 @@ text/html; charset=utf-8
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/mediatyper).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/mediatyper).
 
 ## Deviations from upstream
 
@@ -84,6 +84,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

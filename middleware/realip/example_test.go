@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/realip"
+	"goported.com/express"
+	"goported.com/express/middleware/realip"
 )
 
 // ExampleNew shows the middleware resolving a client address from behind a

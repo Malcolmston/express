@@ -3,7 +3,7 @@ package ipaddr_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/ipaddr"
+	"goported.com/express/ipaddr"
 )
 
 // ExampleParse parses a textual IPv4 address into an *Address and inspects it.

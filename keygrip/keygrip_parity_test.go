@@ -22,7 +22,7 @@ package keygrip_test
 import (
 	"testing"
 
-	"github.com/malcolmston/express/keygrip"
+	"goported.com/express/keygrip"
 )
 
 // upstream sha256 vector:

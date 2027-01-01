@@ -1,6 +1,6 @@
 # rangeparser — parses the HTTP Range header, a port of the npm "range-parser" package used by Express
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/rangeparser.svg)](https://pkg.go.dev/github.com/malcolmston/express/rangeparser)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/rangeparser.svg)](https://pkg.go.dev/goported.com/express/rangeparser)
 
 Package rangeparser parses the HTTP Range header, a port of the npm
 "range-parser" package used by Express for req.range and by static file
@@ -19,11 +19,11 @@ last byte and translating suffix ranges into absolute [Start, End] offsets.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/rangeparser"
+import "goported.com/express/rangeparser"
 ```
 
 ## Usage
@@ -72,7 +72,7 @@ ranges, code := rangeparser.Parse(1000, "bytes=0-100,50-200,300-400", true)
 `ResultOK`, `ResultUnsatisfiable`, `ResultMalformed`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/rangeparser).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/rangeparser).
 
 ## Deviations from upstream
 
@@ -81,6 +81,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

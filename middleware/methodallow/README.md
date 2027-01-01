@@ -1,6 +1,6 @@
 # methodallow — provides middleware that restricts requests to a configured set of HTTP methods
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/methodallow.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/methodallow)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/methodallow.svg)](https://pkg.go.dev/goported.com/express/middleware/methodallow)
 
 Package methodallow provides middleware that restricts requests to a
 configured set of HTTP methods, responding with 405 Method Not Allowed
@@ -20,11 +20,11 @@ discoverable to clients and API tooling.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/methodallow"
+import "goported.com/express/middleware/methodallow"
 ```
 
 ## Usage
@@ -68,7 +68,7 @@ DELETE: status=405 allow=GET, POST
 | `Options` | Options configures the method-allow middleware. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/methodallow).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/methodallow).
 
 ## Deviations from upstream
 
@@ -77,6 +77,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -1,6 +1,6 @@
 # xssfilter — provides express middleware that sets the legacy X-XSS-Protection response header
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/xssfilter.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/xssfilter)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/xssfilter.svg)](https://pkg.go.dev/goported.com/express/middleware/xssfilter)
 
 Package xssfilter provides express middleware that sets the legacy
 X-XSS-Protection response header on every response. It is the express analogue
@@ -20,11 +20,11 @@ that intent explicitly and suppresses any residual legacy behavior.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/xssfilter"
+import "goported.com/express/middleware/xssfilter"
 ```
 
 ## Usage
@@ -64,7 +64,7 @@ app := express.New()
 | `Options` | Options configures the xssfilter middleware. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/xssfilter).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/xssfilter).
 
 ## Deviations from upstream
 
@@ -73,6 +73,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

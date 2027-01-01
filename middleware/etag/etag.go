@@ -53,7 +53,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // captureWriter buffers the response body so an ETag can be computed over the

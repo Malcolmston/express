@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/uptime"
+	"goported.com/express"
+	"goported.com/express/middleware/uptime"
 )
 
 // ExampleNew demonstrates stamping an uptime header and reading the same value

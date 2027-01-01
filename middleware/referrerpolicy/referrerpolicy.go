@@ -44,7 +44,7 @@ package referrerpolicy
 import (
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Options configures the referrerpolicy middleware. The zero value is usable

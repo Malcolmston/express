@@ -3,7 +3,7 @@ package encodeurl_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/encodeurl"
+	"goported.com/express/encodeurl"
 )
 
 // ExampleEncode percent-encodes the unsafe characters in a URL while leaving

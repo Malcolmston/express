@@ -3,7 +3,7 @@ package snowflake_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/snowflake"
+	"goported.com/express/snowflake"
 )
 
 // ExampleNode_GenerateAt builds an id for an explicit millisecond timestamp so

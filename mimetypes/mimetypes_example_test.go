@@ -3,7 +3,7 @@ package mimetypes_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/mimetypes"
+	"goported.com/express/mimetypes"
 )
 
 // ExampleLookup resolves a filename to its MIME type. Lookup accepts a full

@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/cors"
+	"goported.com/express"
+	"goported.com/express/middleware/cors"
 )
 
 // Example configures the CORS middleware with an explicit allow-list and drives

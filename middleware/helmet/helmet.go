@@ -59,7 +59,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Options configures the helmet middleware. The zero value is usable and

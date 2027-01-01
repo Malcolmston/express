@@ -3,7 +3,7 @@ package truncate_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/truncate"
+	"goported.com/express/truncate"
 )
 
 // ExampleTruncate shortens a string to at most the given number of runes,

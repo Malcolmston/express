@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 func TestExpiresHeader(t *testing.T) {

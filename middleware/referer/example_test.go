@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/referer"
+	"goported.com/express"
+	"goported.com/express/middleware/referer"
 )
 
 // ExampleNew captures the Referer header once and reads it back downstream. The

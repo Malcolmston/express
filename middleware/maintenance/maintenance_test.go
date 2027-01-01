@@ -4,8 +4,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/maintenance"
+	"goported.com/express"
+	"goported.com/express/middleware/maintenance"
 )
 
 func TestToggle(t *testing.T) {

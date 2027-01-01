@@ -49,7 +49,7 @@ import (
 	"net/http"
 	"sort"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Options configures the healthcheck middleware.

@@ -1,6 +1,6 @@
 # dnsprefetch — provides middleware that sets the X-DNS-Prefetch-Control response header
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/dnsprefetch.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/dnsprefetch)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/dnsprefetch.svg)](https://pkg.go.dev/goported.com/express/middleware/dnsprefetch)
 
 Package dnsprefetch provides middleware that sets the X-DNS-Prefetch-Control
 response header, controlling whether browsers speculatively resolve the DNS
@@ -21,11 +21,11 @@ it to a specific router when only some pages warrant a different setting.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/dnsprefetch"
+import "goported.com/express/middleware/dnsprefetch"
 ```
 
 ## Usage
@@ -65,7 +65,7 @@ on
 | `Options` | Options configures the dnsprefetch middleware. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/dnsprefetch).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/dnsprefetch).
 
 ## Deviations from upstream
 
@@ -74,6 +74,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

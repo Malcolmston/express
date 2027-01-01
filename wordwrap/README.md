@@ -1,6 +1,6 @@
 # wordwrap — wraps text to a fixed width, modeled on the npm "word-wrap" package
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/wordwrap.svg)](https://pkg.go.dev/github.com/malcolmston/express/wordwrap)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/wordwrap.svg)](https://pkg.go.dev/goported.com/express/wordwrap)
 
 Package wordwrap wraps text to a fixed width, modeled on the npm "word-wrap"
 package. It is a standard-library-only Go port that reflows a paragraph of
@@ -19,11 +19,11 @@ and the indent does not eat into the usable width.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/wordwrap"
+import "goported.com/express/wordwrap"
 ```
 
 ## Usage
@@ -70,7 +70,7 @@ dog
 `DefaultWidth`, `DefaultIndent`, `DefaultNewline`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/wordwrap).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/wordwrap).
 
 ## Deviations from upstream
 
@@ -79,6 +79,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

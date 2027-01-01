@@ -3,7 +3,7 @@ package contentdisposition_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/contentdisposition"
+	"goported.com/express/contentdisposition"
 )
 
 // ExampleFormat builds a Content-Disposition header for a download with an

@@ -3,7 +3,7 @@ package urljoin_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/urljoin"
+	"goported.com/express/urljoin"
 )
 
 // ExampleURLJoin assembles a URL from a base and path fragments, inserting

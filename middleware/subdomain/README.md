@@ -1,6 +1,6 @@
 # subdomain — provides middleware that extracts the subdomain portion of the request's hostname
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/subdomain.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/subdomain)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/subdomain.svg)](https://pkg.go.dev/goported.com/express/middleware/subdomain)
 
 Package subdomain provides middleware that extracts the subdomain portion of
 the request's hostname and stores it on the request for downstream handlers
@@ -20,11 +20,11 @@ inconsistent host parsing scattered through the codebase.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/subdomain"
+import "goported.com/express/middleware/subdomain"
 ```
 
 ## Usage
@@ -72,7 +72,7 @@ api
 `Key`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/subdomain).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/subdomain).
 
 ## Deviations from upstream
 
@@ -81,6 +81,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

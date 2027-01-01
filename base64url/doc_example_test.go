@@ -3,7 +3,7 @@ package base64url_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/base64url"
+	"goported.com/express/base64url"
 )
 
 // ExampleEncodeString encodes a string using the RFC 4648 url-safe alphabet

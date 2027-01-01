@@ -9,8 +9,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/jwtauth"
+	"goported.com/express"
+	"goported.com/express/middleware/jwtauth"
 )
 
 // signHS256 mints an HS256 JWT for the example, mirroring how a real signer (or

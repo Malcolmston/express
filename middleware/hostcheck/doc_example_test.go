@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/hostcheck"
+	"goported.com/express"
+	"goported.com/express/middleware/hostcheck"
 )
 
 // Example wires the hostcheck middleware into an express application and drives

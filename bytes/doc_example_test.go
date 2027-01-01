@@ -3,7 +3,7 @@ package bytes_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/bytes"
+	"goported.com/express/bytes"
 )
 
 // ExampleFormat renders a raw byte count into a compact human-readable label

@@ -49,7 +49,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Path is the request path handled by this middleware.

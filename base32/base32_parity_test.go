@@ -16,7 +16,7 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/malcolmston/express/base32"
+	"goported.com/express/base32"
 )
 
 // ASCII encode vectors: base32.encode(str, true).

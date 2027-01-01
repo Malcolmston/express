@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/csrf"
+	"goported.com/express"
+	"goported.com/express/middleware/csrf"
 )
 
 // Example demonstrates the double-submit-cookie flow end to end. A first GET

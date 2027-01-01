@@ -1,6 +1,6 @@
 # slugify — converts strings into URL-safe slugs
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/slugify.svg)](https://pkg.go.dev/github.com/malcolmston/express/slugify)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/slugify.svg)](https://pkg.go.dev/goported.com/express/slugify)
 [![Parity](https://img.shields.io/badge/parity-100%25-brightgreen)](https://github.com/malcolmston/go/tree/main/parity/express/nested/slugify)
 
 Package slugify converts strings into URL-safe slugs, mirroring the behavior
@@ -26,11 +26,11 @@ are replaced by the separator; and the result is optionally lowercased.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/slugify"
+import "goported.com/express/slugify"
 ```
 
 ## Usage
@@ -61,7 +61,7 @@ creme-brulee
 | `Options` | Options configures Slugify. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/slugify).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/slugify).
 
 ## Measured parity
 
@@ -87,6 +87,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

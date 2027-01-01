@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/malcolmston/express/totp"
+	"goported.com/express/totp"
 )
 
 // ExampleGenerateAt produces a time-based one-time password for an explicit

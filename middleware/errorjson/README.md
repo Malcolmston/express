@@ -1,6 +1,6 @@
 # errorjson — provides an express error-handling middleware that renders unhandled errors as a JSON
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/errorjson.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/errorjson)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/errorjson.svg)](https://pkg.go.dev/goported.com/express/middleware/errorjson)
 
 Package errorjson provides an express error-handling middleware that renders
 unhandled errors as a JSON object of the form {"error": "<message>"}. It plays
@@ -20,11 +20,11 @@ here.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/errorjson"
+import "goported.com/express/middleware/errorjson"
 ```
 
 ## Usage
@@ -66,7 +66,7 @@ app := express.New()
 | `Options` | Options configures the JSON error handler. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/errorjson).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/errorjson).
 
 ## Deviations from upstream
 
@@ -75,6 +75,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

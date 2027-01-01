@@ -6,8 +6,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/signedcookies"
+	"goported.com/express"
+	"goported.com/express/middleware/signedcookies"
 )
 
 // ExampleNew demonstrates gating a route behind an HMAC-signed cookie. The

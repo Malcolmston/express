@@ -1,6 +1,6 @@
 # debounce — provides a faithful port of lodash's debounce utility
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/debounce.svg)](https://pkg.go.dev/github.com/malcolmston/express/debounce)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/debounce.svg)](https://pkg.go.dev/goported.com/express/debounce)
 
 Package debounce provides a faithful port of lodash's debounce utility, built
 on only the Go standard library. A debounced function coalesces a burst of
@@ -20,11 +20,11 @@ code only has to say "something happened" by calling Call.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/debounce"
+import "goported.com/express/debounce"
 ```
 
 ## Usage
@@ -85,7 +85,7 @@ count := 0
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/debounce).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/debounce).
 
 ## Deviations from upstream
 
@@ -94,6 +94,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

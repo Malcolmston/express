@@ -4,8 +4,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/abtest"
+	"goported.com/express"
+	"goported.com/express/middleware/abtest"
 )
 
 // ExampleNew demonstrates mounting the A/B test middleware on an express

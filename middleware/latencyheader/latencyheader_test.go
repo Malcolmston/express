@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/latencyheader"
+	"goported.com/express"
+	"goported.com/express/middleware/latencyheader"
 )
 
 func TestLatencyHeaderDeterministic(t *testing.T) {

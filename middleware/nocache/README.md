@@ -1,6 +1,6 @@
 # nocache — provides express middleware that instructs clients and proxies never to cache
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/nocache.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/nocache)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/nocache.svg)](https://pkg.go.dev/goported.com/express/middleware/nocache)
 
 Package nocache provides express middleware that instructs clients and proxies
 never to cache the response. It is the express port of the Node nocache
@@ -19,11 +19,11 @@ explicit is both a correctness and a security measure.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/nocache"
+import "goported.com/express/middleware/nocache"
 ```
 
 ## Usage
@@ -61,7 +61,7 @@ no-cache
 | `func New() express.Handler` | New returns middleware that sets the standard set of no-cache headers: Cache-Control, Pragma, and Expires. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/nocache).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/nocache).
 
 ## Deviations from upstream
 
@@ -70,6 +70,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

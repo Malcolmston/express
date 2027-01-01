@@ -3,7 +3,7 @@ package chunk_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/chunk"
+	"goported.com/express/chunk"
 )
 
 // ExampleChunk splits a flat slice into groups of at most the given size,

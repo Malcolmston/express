@@ -39,7 +39,7 @@
 // document, add your own handler and read the same version string.
 package version
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // Options configures the version middleware.
 type Options struct {

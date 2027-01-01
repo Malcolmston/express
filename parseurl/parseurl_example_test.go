@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express/parseurl"
+	"goported.com/express/parseurl"
 )
 
 // ExampleParse builds an HTTP request with a path and query string and parses

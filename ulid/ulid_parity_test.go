@@ -21,7 +21,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/malcolmston/express/ulid"
+	"goported.com/express/ulid"
 )
 
 // TestParityDecodeTime mirrors ulid.spec.ts "decodeTime":

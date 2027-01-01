@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/jsonp"
+	"goported.com/express"
+	"goported.com/express/middleware/jsonp"
 )
 
 // Example demonstrates how the jsonp middleware upgrades an ordinary JSON

@@ -35,7 +35,7 @@
 // 200/503 JSON contract.
 package healthz
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // Options configures the healthz middleware.
 type Options struct {

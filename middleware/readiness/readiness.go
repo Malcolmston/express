@@ -49,7 +49,7 @@ package readiness
 import (
 	"net/http"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Options configures the readiness middleware.

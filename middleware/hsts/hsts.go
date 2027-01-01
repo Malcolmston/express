@@ -43,7 +43,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // DefaultMaxAge is the default max-age in seconds (180 days).

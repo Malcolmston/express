@@ -5,8 +5,8 @@ import (
 	"net/http/httptest"
 	"strings"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/responsetime"
+	"goported.com/express"
+	"goported.com/express/middleware/responsetime"
 )
 
 // ExampleNew mounts the response-time middleware at the front of an express app

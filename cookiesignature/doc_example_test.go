@@ -3,7 +3,7 @@ package cookiesignature_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/cookiesignature"
+	"goported.com/express/cookiesignature"
 )
 
 // ExampleSign appends an HMAC-SHA256 signature to a value, producing the

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/malcolmston/express/hashids"
+	"goported.com/express/hashids"
 )
 
 // ExampleHashID_Encode shows how to turn a single non-negative integer into a

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // TestDecompressClose reads and closes the wrapped body, exercising gzipBody.Close.

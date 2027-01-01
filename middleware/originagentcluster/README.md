@@ -1,6 +1,6 @@
 # originagentcluster — provides middleware that sets the Origin-Agent-Cluster response header on every
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/originagentcluster.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/originagentcluster)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/originagentcluster.svg)](https://pkg.go.dev/goported.com/express/middleware/originagentcluster)
 
 Package originagentcluster provides middleware that sets the
 Origin-Agent-Cluster response header on every response, requesting that the
@@ -20,11 +20,11 @@ never rely on cross-origin, same-site DOM access.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/originagentcluster"
+import "goported.com/express/middleware/originagentcluster"
 ```
 
 ## Usage
@@ -59,7 +59,7 @@ app := express.New()
 | `func New() express.Handler` | New returns middleware that sets Origin-Agent-Cluster: ?1. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/originagentcluster).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/originagentcluster).
 
 ## Deviations from upstream
 
@@ -68,6 +68,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

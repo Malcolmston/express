@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/cookieparser"
+	"goported.com/express"
+	"goported.com/express/middleware/cookieparser"
 )
 
 // Example demonstrates reading request cookies with the cookieparser

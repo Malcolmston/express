@@ -1,6 +1,6 @@
 # function — provides idiomatic, generic Go ports of lodash's "Function" category
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/lodash/function.svg)](https://pkg.go.dev/github.com/malcolmston/express/lodash/function)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/lodash/function.svg)](https://pkg.go.dev/goported.com/express/lodash/function)
 
 Package function provides idiomatic, generic Go ports of lodash's "Function"
 category (https://lodash.com/docs — after, before, negate, memoize, flip,
@@ -24,11 +24,11 @@ and right-to-left.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/lodash/function"
+import "goported.com/express/lodash/function"
 ```
 
 ## Exported surface
@@ -55,7 +55,7 @@ import "github.com/malcolmston/express/lodash/function"
 | `func Wrap[T, R any](value T, wrapper func(T) R) func() R` | Wrap returns a niladic function that calls wrapper with value, mirroring lodash.wrap for the common single-value case. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/lodash/function).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/lodash/function).
 
 ## Deviations from upstream
 
@@ -64,6 +64,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

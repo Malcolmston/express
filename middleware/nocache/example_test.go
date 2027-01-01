@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/nocache"
+	"goported.com/express"
+	"goported.com/express/middleware/nocache"
 )
 
 // ExampleNew registers the nocache middleware on an express application so that

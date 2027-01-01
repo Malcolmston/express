@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/downloadheader"
+	"goported.com/express"
+	"goported.com/express/middleware/downloadheader"
 )
 
 // Example demonstrates mounting the downloadheader middleware so that every

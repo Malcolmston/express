@@ -3,7 +3,7 @@ package timingsafe_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/timingsafe"
+	"goported.com/express/timingsafe"
 )
 
 // ExampleEqual compares two byte slices in constant time. It returns true when

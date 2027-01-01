@@ -3,7 +3,7 @@ package contentrange_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/contentrange"
+	"goported.com/express/contentrange"
 )
 
 // ExampleFormat builds a Content-Range header value from its numeric parts. The

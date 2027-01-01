@@ -64,7 +64,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 var emailRe = regexp.MustCompile(`^[^@\s]+@[^@\s]+\.[^@\s]+$`)

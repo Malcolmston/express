@@ -5,8 +5,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/concurrencylimit"
+	"goported.com/express"
+	"goported.com/express/middleware/concurrencylimit"
 )
 
 func TestRejectsWhenFull(t *testing.T) {

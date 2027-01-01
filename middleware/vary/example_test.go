@@ -5,8 +5,8 @@ import (
 	"net/http/httptest"
 	"strings"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/vary"
+	"goported.com/express"
+	"goported.com/express/middleware/vary"
 )
 
 // Example demonstrates the vary middleware declaring the request headers a

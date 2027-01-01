@@ -35,7 +35,7 @@
 // effect exactly; the difference is only in how the desired value is expressed.
 package xssfilter
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // Options configures the xssfilter middleware. The zero value is usable and
 // yields X-XSS-Protection: 0.

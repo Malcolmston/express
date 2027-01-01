@@ -1,6 +1,6 @@
 # uniq — removes duplicate elements from a slice, preserving order
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/uniq.svg)](https://pkg.go.dev/github.com/malcolmston/express/uniq)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/uniq.svg)](https://pkg.go.dev/goported.com/express/uniq)
 
 Package uniq removes duplicate elements from a slice, preserving order. It is
 a standard-library-only Go port of lodash's _.uniq and _.uniqBy
@@ -20,11 +20,11 @@ freshly allocated slice; the input is never modified.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/uniq"
+import "goported.com/express/uniq"
 ```
 
 ## Usage
@@ -51,7 +51,7 @@ words := []string{"apple", "banana", "avocado", "cherry", "blueberry"}
 | `func UniqBy[T any, K comparable](s []T, key func(T) K) []T` | UniqBy returns a new slice containing the first element of s for each distinct value produced by key. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/uniq).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/uniq).
 
 ## Deviations from upstream
 
@@ -60,6 +60,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

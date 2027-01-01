@@ -1,6 +1,6 @@
 # forwarded — parses the X-Forwarded-For header along with a socket remote address to produce
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/forwarded.svg)](https://pkg.go.dev/github.com/malcolmston/express/forwarded)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/forwarded.svg)](https://pkg.go.dev/goported.com/express/forwarded)
 
 Package forwarded parses the X-Forwarded-For header along with a socket remote
 address to produce the chain of addresses that a request traversed. It is a Go
@@ -18,11 +18,11 @@ addresses each proxy observed and appended as the request was relayed onward.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/forwarded"
+import "goported.com/express/forwarded"
 ```
 
 ## Usage
@@ -52,7 +52,7 @@ r, _ := http.NewRequest("GET", "http://example.com", nil)
 | `func FromRequest(r *http.Request) []string` | FromRequest returns the address chain for an *http.Request, reading r.RemoteAddr (with the port stripped) and the X-Forwarded-For header. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/forwarded).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/forwarded).
 
 ## Deviations from upstream
 
@@ -61,6 +61,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

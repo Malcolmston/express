@@ -3,7 +3,7 @@ package xid_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/xid"
+	"goported.com/express/xid"
 )
 
 // ExampleNew generates a sortable 12-byte identifier encoded as a 20-character

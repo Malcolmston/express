@@ -1,6 +1,6 @@
 # jsonwebtoken — signs and verifies JSON Web Tokens (JWTs) using HMAC (HS256/HS384/HS512)
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/jsonwebtoken.svg)](https://pkg.go.dev/github.com/malcolmston/express/jsonwebtoken)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/jsonwebtoken.svg)](https://pkg.go.dev/goported.com/express/jsonwebtoken)
 [![Parity](https://img.shields.io/badge/parity-100%25-brightgreen)](https://github.com/malcolmston/go/tree/main/parity/express/nested/jsonwebtoken)
 
 Package jsonwebtoken signs and verifies JSON Web Tokens (JWTs) using HMAC
@@ -21,11 +21,11 @@ module.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/jsonwebtoken"
+import "goported.com/express/jsonwebtoken"
 ```
 
 ## Usage
@@ -92,7 +92,7 @@ user-42
 `ErrInvalidSignature`, `ErrTokenExpired`, `ErrTokenNotValidYet`, `ErrInvalidToken`, `ErrUnsupportedAlg`, `ErrInvalidAudience`, `ErrInvalidIssuer`, `ErrInvalidSubject`, `ErrInvalidJwtID`, `ErrTokenTooOld`, `ErrMissingIssuedAt`, `ErrMissingKey`, `ErrAsymmetricKey`, `ErrClaimConflict`, `ErrInvalidClaimType`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/jsonwebtoken).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/jsonwebtoken).
 
 ## Measured parity
 
@@ -118,6 +118,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

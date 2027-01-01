@@ -3,7 +3,7 @@ package groupby_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/groupby"
+	"goported.com/express/groupby"
 )
 
 // ExampleGroupBy partitions a slice of integers into buckets by parity. The key

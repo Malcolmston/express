@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/version"
+	"goported.com/express"
+	"goported.com/express/middleware/version"
 )
 
 // Example mounts the version middleware and issues two requests through

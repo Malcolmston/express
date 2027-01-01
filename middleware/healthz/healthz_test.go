@@ -4,8 +4,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/healthz"
+	"goported.com/express"
+	"goported.com/express/middleware/healthz"
 )
 
 func TestHealthzResponds(t *testing.T) {

@@ -1,6 +1,6 @@
 # requestdump — provides development middleware that records a snapshot of each incoming request
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/requestdump.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/requestdump)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/requestdump.svg)](https://pkg.go.dev/goported.com/express/middleware/requestdump)
 
 Package requestdump provides development middleware that records a snapshot of
 each incoming request (method, path, headers, and capture time) into a
@@ -22,11 +22,11 @@ development guards rather than enabled globally in production.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/requestdump"
+import "goported.com/express/middleware/requestdump"
 ```
 
 ## Usage
@@ -80,7 +80,7 @@ GET /users
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/requestdump).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/requestdump).
 
 ## Deviations from upstream
 
@@ -89,6 +89,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

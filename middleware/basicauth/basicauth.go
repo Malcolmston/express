@@ -45,7 +45,7 @@ import (
 	"encoding/base64"
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Options configures the Basic authentication middleware.

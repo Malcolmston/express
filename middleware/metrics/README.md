@@ -1,6 +1,6 @@
 # metrics — provides middleware that records basic request metrics for the express framework
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/metrics.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/metrics)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/metrics.svg)](https://pkg.go.dev/goported.com/express/middleware/metrics)
 
 Package metrics provides middleware that records basic request metrics for the
 express framework: the total number of requests and a breakdown by status
@@ -19,11 +19,11 @@ often exactly what a small service needs.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/metrics"
+import "goported.com/express/middleware/metrics"
 ```
 
 ## Usage
@@ -71,7 +71,7 @@ handler, m := metrics.New()
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/metrics).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/metrics).
 
 ## Deviations from upstream
 
@@ -80,6 +80,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

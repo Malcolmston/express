@@ -1,6 +1,6 @@
 # str — ports the "String" category of the npm lodash library to Go
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/lodash/str.svg)](https://pkg.go.dev/github.com/malcolmston/express/lodash/str)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/lodash/str.svg)](https://pkg.go.dev/goported.com/express/lodash/str)
 
 Package str ports the "String" category of the npm lodash library to Go. It
 provides the familiar lodash string helpers: the case converters (CamelCase,
@@ -25,11 +25,11 @@ by code point.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/lodash/str"
+import "goported.com/express/lodash/str"
 ```
 
 ## Usage
@@ -92,7 +92,7 @@ fooBar
 | `TruncateOptions` | TruncateOptions configures Truncate. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/lodash/str).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/lodash/str).
 
 ## Deviations from upstream
 
@@ -101,6 +101,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -3,7 +3,7 @@ package slugify_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/slugify"
+	"goported.com/express/slugify"
 )
 
 // ExampleSlugify converts a title into a URL-safe slug using the library

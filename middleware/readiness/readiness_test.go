@@ -4,8 +4,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/readiness"
+	"goported.com/express"
+	"goported.com/express/middleware/readiness"
 )
 
 func TestReady(t *testing.T) {

@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/requestdump"
+	"goported.com/express"
+	"goported.com/express/middleware/requestdump"
 )
 
 // ExampleNew wires the request-dump middleware into an express application and

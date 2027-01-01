@@ -1,6 +1,6 @@
 # slowdown — provides middleware that progressively delays responses for a client once it exceeds
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/slowdown.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/slowdown)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/slowdown.svg)](https://pkg.go.dev/goported.com/express/middleware/slowdown)
 
 Package slowdown provides middleware that progressively delays responses for a
 client once it exceeds a configured request threshold within a fixed window.
@@ -20,11 +20,11 @@ throttling an attacker but a limiter's outright 429 would be too blunt.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/slowdown"
+import "goported.com/express/middleware/slowdown"
 ```
 
 ## Usage
@@ -69,7 +69,7 @@ var delays []time.Duration
 | `Options` | Options configures the slow-down middleware. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/slowdown).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/slowdown).
 
 ## Deviations from upstream
 
@@ -78,6 +78,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -3,7 +3,7 @@ package deburr_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/deburr"
+	"goported.com/express/deburr"
 )
 
 // ExampleDeburr converts accented Latin letters to their basic ASCII

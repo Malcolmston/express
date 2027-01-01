@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/acceptlanguage"
+	"goported.com/express"
+	"goported.com/express/middleware/acceptlanguage"
 )
 
 // ExampleNew demonstrates negotiating a request's language against a fixed set

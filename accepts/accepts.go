@@ -52,8 +52,8 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/malcolmston/express/mimetypes"
-	"github.com/malcolmston/express/negotiator"
+	"goported.com/express/mimetypes"
+	"goported.com/express/negotiator"
 )
 
 // Accepts negotiates acceptable response representations for a request based

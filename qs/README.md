@@ -1,6 +1,6 @@
 # qs — parses and serializes URL query strings with support for nested objects and arrays via
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/qs.svg)](https://pkg.go.dev/github.com/malcolmston/express/qs)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/qs.svg)](https://pkg.go.dev/goported.com/express/qs)
 [![Parity](https://img.shields.io/badge/parity-100%25-brightgreen)](https://github.com/malcolmston/go/tree/main/parity/express/nested/qs)
 
 Package qs parses and serializes URL query strings with support for nested
@@ -18,11 +18,11 @@ reconstruct that shape rather than a flat list of strings.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/qs"
+import "goported.com/express/qs"
 ```
 
 ## Usage
@@ -62,7 +62,7 @@ a[b]=1&a[c]=2
 `DefaultDepth`, `DefaultParameterLimit`, `DefaultArrayLimit`, `DefaultDelimiter`, `DuplicatesCombine`, `DuplicatesFirst`, `DuplicatesLast`, `ArrayFormatIndices`, `ArrayFormatBrackets`, `ArrayFormatRepeat`, `ArrayFormatComma`, `FormatRFC3986`, `FormatRFC1738`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/qs).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/qs).
 
 ## Measured parity
 
@@ -88,6 +88,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/querylimit"
+	"goported.com/express"
+	"goported.com/express/middleware/querylimit"
 )
 
 // ExampleNew demonstrates rejecting requests whose raw query string is too

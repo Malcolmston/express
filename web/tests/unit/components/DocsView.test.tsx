@@ -6,10 +6,10 @@ import type { DocIndex } from 'go-ui';
 
 // A minimal DocIndex the stubbed fetch returns for DocsApp's doc.json request.
 const DOC_INDEX: DocIndex = {
-  module: 'github.com/malcolmston/express',
+  module: 'goported.com/express',
   packages: [
     {
-      importPath: 'github.com/malcolmston/express',
+      importPath: 'goported.com/express',
       name: 'express',
       synopsis: 'Package express is a web framework.',
       doc: 'Package express is a web framework.',

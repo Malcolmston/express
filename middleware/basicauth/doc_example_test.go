@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/basicauth"
+	"goported.com/express"
+	"goported.com/express/middleware/basicauth"
 )
 
 // ExampleNew builds Basic authentication middleware and mounts it in front of a

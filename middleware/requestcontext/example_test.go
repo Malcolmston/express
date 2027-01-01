@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/requestcontext"
+	"goported.com/express"
+	"goported.com/express/middleware/requestcontext"
 )
 
 // ExampleNew demonstrates attaching a request-scoped context to each request

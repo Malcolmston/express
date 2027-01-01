@@ -41,7 +41,7 @@ import (
 	"crypto/rand"
 	"encoding/base64"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // ContextKey is the key under which the generated nonce is stored on the

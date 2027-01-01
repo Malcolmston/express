@@ -3,7 +3,7 @@ package deepmerge_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/deepmerge"
+	"goported.com/express/deepmerge"
 )
 
 // ExampleMerge deeply combines two maps into a brand new map. Keys present in

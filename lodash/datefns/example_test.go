@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/malcolmston/express/lodash/datefns"
+	"goported.com/express/lodash/datefns"
 )
 
 // This example renders a fixed instant with Format using date-fns style tokens.

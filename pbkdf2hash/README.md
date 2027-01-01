@@ -1,6 +1,6 @@
 # pbkdf2hash — implements PBKDF2-HMAC-SHA256 key derivation together with a self-describing
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/pbkdf2hash.svg)](https://pkg.go.dev/github.com/malcolmston/express/pbkdf2hash)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/pbkdf2hash.svg)](https://pkg.go.dev/goported.com/express/pbkdf2hash)
 
 Package pbkdf2hash implements PBKDF2-HMAC-SHA256 key derivation together with
 a self-describing, textual password-hash encoding. It occupies the same niche
@@ -22,11 +22,11 @@ tables and ensures two users with the same password produce different hashes.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/pbkdf2hash"
+import "goported.com/express/pbkdf2hash"
 ```
 
 ## Usage
@@ -73,7 +73,7 @@ false
 `DefaultIterations`, `DefaultSaltLength`, `DefaultKeyLength`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/pbkdf2hash).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/pbkdf2hash).
 
 ## Deviations from upstream
 
@@ -82,6 +82,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

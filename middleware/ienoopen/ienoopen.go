@@ -39,7 +39,7 @@
 // the Response abstraction rather than a Node res.setHeader call.
 package ienoopen
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // New returns middleware that sets X-Download-Options: noopen.
 func New() express.Handler {

@@ -1,6 +1,6 @@
 # ipblocklist — provides middleware that rejects requests whose client IP address matches a configured
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/ipblocklist.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/ipblocklist)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/ipblocklist.svg)](https://pkg.go.dev/goported.com/express/middleware/ipblocklist)
 
 Package ipblocklist provides middleware that rejects requests whose client IP
 address matches a configured blocklist of exact addresses or CIDR ranges,
@@ -20,11 +20,11 @@ are the trusted ones.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/ipblocklist"
+import "goported.com/express/middleware/ipblocklist"
 ```
 
 ## Usage
@@ -73,7 +73,7 @@ app := express.New()
 | `Options` | Options configures the IP blocklist middleware. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/ipblocklist).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/ipblocklist).
 
 ## Deviations from upstream
 
@@ -82,6 +82,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

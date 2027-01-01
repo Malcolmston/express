@@ -4,8 +4,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/requireauth"
+	"goported.com/express"
+	"goported.com/express/middleware/requireauth"
 )
 
 func TestAuthenticated(t *testing.T) {

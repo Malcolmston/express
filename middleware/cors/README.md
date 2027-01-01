@@ -1,6 +1,6 @@
 # cors — provides configurable Cross-Origin Resource Sharing (CORS) middleware for the express
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/cors.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/cors)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/cors.svg)](https://pkg.go.dev/goported.com/express/middleware/cors)
 
 Package cors provides configurable Cross-Origin Resource Sharing (CORS)
 middleware for the express framework. It sets the appropriate Access-Control-*
@@ -20,11 +20,11 @@ are handled, but it can equally guard a single router or path prefix.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/cors"
+import "goported.com/express/middleware/cors"
 ```
 
 ## Usage
@@ -82,7 +82,7 @@ preflight allow-methods: GET, POST
 | `Options` | Options configures the CORS middleware. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/cors).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/cors).
 
 ## Deviations from upstream
 
@@ -91,6 +91,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

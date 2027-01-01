@@ -6,8 +6,8 @@ import (
 	"net/http/httptest"
 	"strings"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/rawbody"
+	"goported.com/express"
+	"goported.com/express/middleware/rawbody"
 )
 
 // ExampleNew demonstrates buffering the request body so it can be read more

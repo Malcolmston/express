@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/malcolmston/express/accepts"
+	"goported.com/express/accepts"
 )
 
 // ExampleAccepts_Type shows server-side content negotiation for a response

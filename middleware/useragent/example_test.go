@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/useragent"
+	"goported.com/express"
+	"goported.com/express/middleware/useragent"
 )
 
 // Example wires the useragent middleware into an express application and drives

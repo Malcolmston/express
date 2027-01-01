@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/concurrencylimit"
+	"goported.com/express"
+	"goported.com/express/middleware/concurrencylimit"
 )
 
 // Example demonstrates capping in-flight requests with the concurrencylimit

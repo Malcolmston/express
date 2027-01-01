@@ -6,8 +6,8 @@ import (
 	"net/http/httptest"
 	"strings"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/cspnonce"
+	"goported.com/express"
+	"goported.com/express/middleware/cspnonce"
 )
 
 // Example wires the CSP nonce middleware into an express application and shows a

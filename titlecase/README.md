@@ -1,6 +1,6 @@
 # titlecase — converts strings to Title Case, matching the behavior of the npm "title-case" package
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/titlecase.svg)](https://pkg.go.dev/github.com/malcolmston/express/titlecase)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/titlecase.svg)](https://pkg.go.dev/goported.com/express/titlecase)
 
 Package titlecase converts strings to Title Case, matching the behavior of the
 npm "title-case" package from the change-case family
@@ -19,11 +19,11 @@ lower case except at the start or end of a sentence.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/titlecase"
+import "goported.com/express/titlecase"
 ```
 
 ## Usage
@@ -60,7 +60,7 @@ Pass camelCase Through
 `DefaultSmallWords`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/titlecase).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/titlecase).
 
 ## Deviations from upstream
 
@@ -69,6 +69,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

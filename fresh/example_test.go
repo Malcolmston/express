@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/malcolmston/express/fresh"
+	"goported.com/express/fresh"
 )
 
 // ExampleFresh demonstrates a fresh response validated by ETag. The request

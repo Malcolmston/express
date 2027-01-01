@@ -3,7 +3,7 @@ package flatten_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/flatten"
+	"goported.com/express/flatten"
 )
 
 // ExampleFlatten merges a single level of nesting with full type safety. Given a

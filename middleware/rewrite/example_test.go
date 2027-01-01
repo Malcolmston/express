@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/rewrite"
+	"goported.com/express"
+	"goported.com/express/middleware/rewrite"
 )
 
 // ExampleNew mounts the rewrite middleware ahead of the routes and drives a

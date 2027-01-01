@@ -1,3 +1,3 @@
-module github.com/malcolmston/express
+module goported.com/express
 
 go 1.23

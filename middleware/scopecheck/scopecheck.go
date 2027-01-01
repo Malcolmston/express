@@ -39,7 +39,7 @@
 // 403. Extracting and interpreting scopes is entirely the caller's job.
 package scopecheck
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // Options configures the scope-check middleware.
 type Options struct {

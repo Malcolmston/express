@@ -1,6 +1,6 @@
 # array — provides idiomatic Go generic ports of lodash's array utility functions
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/lodash/array.svg)](https://pkg.go.dev/github.com/malcolmston/express/lodash/array)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/lodash/array.svg)](https://pkg.go.dev/goported.com/express/lodash/array)
 
 Package array provides idiomatic Go generic ports of lodash's array utility
 functions. It is a standalone package that depends only on the standard
@@ -22,11 +22,11 @@ pure, they compose cleanly and are easy to reason about in tests.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/lodash/array"
+import "goported.com/express/lodash/array"
 ```
 
 ## Usage
@@ -115,7 +115,7 @@ fmt.Println(array.Difference([]int{1, 2, 3, 4}, []int{2, 4}))
 | `Pair` | Pair is a key/value pair used by FromPairs and produced by other utilities that model lodash's two-element array pairs. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/lodash/array).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/lodash/array).
 
 ## Deviations from upstream
 
@@ -124,6 +124,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

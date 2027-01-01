@@ -3,7 +3,7 @@ package htmlentities_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/htmlentities"
+	"goported.com/express/htmlentities"
 )
 
 // ExampleEncode shows the default "specialChars" mode, which escapes only the

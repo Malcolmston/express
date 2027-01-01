@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/validator"
+	"goported.com/express"
+	"goported.com/express/validator"
 )
 
 // TestNumericRules exercises Min, Max, IsInt, IsNumber including error branches

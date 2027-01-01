@@ -1,6 +1,6 @@
 # hotp — implements HMAC-based one-time passwords as defined in RFC 4226
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/hotp.svg)](https://pkg.go.dev/github.com/malcolmston/express/hotp)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/hotp.svg)](https://pkg.go.dev/goported.com/express/hotp)
 
 Package hotp implements HMAC-based one-time passwords as defined in RFC 4226,
 used for counter-based two-factor authentication codes. It is a
@@ -22,11 +22,11 @@ Appendix D test vectors.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/hotp"
+import "goported.com/express/hotp"
 ```
 
 ## Usage
@@ -60,7 +60,7 @@ false
 `MaxDigits`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/hotp).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/hotp).
 
 ## Deviations from upstream
 
@@ -69,6 +69,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

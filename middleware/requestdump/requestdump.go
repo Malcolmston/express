@@ -48,7 +48,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Dump is a captured snapshot of a single request. All fields are populated at

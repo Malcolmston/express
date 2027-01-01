@@ -48,7 +48,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // HeaderName is the response header used to report metrics.

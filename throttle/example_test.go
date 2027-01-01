@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/malcolmston/express/throttle"
+	"goported.com/express/throttle"
 )
 
 // fakeClock is a manually advanced Clock so the example is fully deterministic

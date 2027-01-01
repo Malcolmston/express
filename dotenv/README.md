@@ -1,6 +1,6 @@
 # dotenv — parses .env style configuration content and loads it into the process environment
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/dotenv.svg)](https://pkg.go.dev/github.com/malcolmston/express/dotenv)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/dotenv.svg)](https://pkg.go.dev/goported.com/express/dotenv)
 
 Package dotenv parses .env style configuration content and loads it into the
 process environment, mirroring the behavior of the npm "dotenv" library
@@ -18,11 +18,11 @@ a test fixture) and want the parsed values without touching the environment.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/dotenv"
+import "goported.com/express/dotenv"
 ```
 
 ## Usage
@@ -64,7 +64,7 @@ content := []byte("# app config\n" +
 | `func Parse(r io.Reader) (map[string]string, error)` | Parse reads .env formatted content from r and returns the parsed key/value pairs. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/dotenv).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/dotenv).
 
 ## Deviations from upstream
 
@@ -73,6 +73,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/expectct"
+	"goported.com/express"
+	"goported.com/express/middleware/expectct"
 )
 
 // Example demonstrates configuring the expectct middleware with a full set of

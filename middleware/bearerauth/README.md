@@ -1,6 +1,6 @@
 # bearerauth — provides middleware that authenticates requests using an opaque bearer token supplied
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/bearerauth.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/bearerauth)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/bearerauth.svg)](https://pkg.go.dev/goported.com/express/middleware/bearerauth)
 
 Package bearerauth provides middleware that authenticates requests using an
 opaque bearer token supplied in the Authorization header. It is the express
@@ -21,11 +21,11 @@ the caller-supplied Verify callback.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/bearerauth"
+import "goported.com/express/middleware/bearerauth"
 ```
 
 ## Usage
@@ -80,7 +80,7 @@ app := express.New()
 | `Options` | Options configures the bearer authentication middleware. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/bearerauth).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/bearerauth).
 
 ## Deviations from upstream
 
@@ -89,6 +89,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -51,7 +51,7 @@ import (
 	"encoding/hex"
 	"time"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Key is the request value key under which the *Ctx is stored.

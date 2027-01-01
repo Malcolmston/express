@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/malcolmston/express/negotiator"
+	"goported.com/express/negotiator"
 )
 
 // ExampleNegotiator_MediaType shows how to pick the single best response

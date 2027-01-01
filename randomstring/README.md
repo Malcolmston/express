@@ -1,6 +1,6 @@
 # randomstring — standard-library port of the npm "randomstring" library
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/randomstring.svg)](https://pkg.go.dev/github.com/malcolmston/express/randomstring)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/randomstring.svg)](https://pkg.go.dev/goported.com/express/randomstring)
 
 Package randomstring is a standard-library port of the npm "randomstring"
 library. It generates random strings from named character-set presets or a
@@ -17,11 +17,11 @@ math/rand.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/randomstring"
+import "goported.com/express/randomstring"
 ```
 
 ## Usage
@@ -60,7 +60,7 @@ s, err := randomstring.Generate(16, "numeric")
 | `Options` | Options mirrors the options object accepted by the npm original's randomstring.generate(options). |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/randomstring).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/randomstring).
 
 ## Deviations from upstream
 
@@ -69,6 +69,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

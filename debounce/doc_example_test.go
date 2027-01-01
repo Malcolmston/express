@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/malcolmston/express/debounce"
+	"goported.com/express/debounce"
 )
 
 // ExampleDebouncer coalesces a burst of rapid calls into a single invocation.

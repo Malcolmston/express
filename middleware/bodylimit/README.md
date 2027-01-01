@@ -1,6 +1,6 @@
 # bodylimit — provides express middleware that rejects requests whose body exceeds a configured size
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/bodylimit.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/bodylimit)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/bodylimit.svg)](https://pkg.go.dev/goported.com/express/middleware/bodylimit)
 
 Package bodylimit provides express middleware that rejects requests whose body
 exceeds a configured size, guarding handlers against oversized uploads. It is
@@ -20,11 +20,11 @@ should only ever receive tiny payloads.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/bodylimit"
+import "goported.com/express/middleware/bodylimit"
 ```
 
 ## Usage
@@ -74,7 +74,7 @@ app := express.New()
 `DefaultMaxBytes`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/bodylimit).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/bodylimit).
 
 ## Deviations from upstream
 
@@ -83,6 +83,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

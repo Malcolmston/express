@@ -4,7 +4,7 @@ import (
 	"encoding/hex"
 	"fmt"
 
-	"github.com/malcolmston/express/pbkdf2hash"
+	"goported.com/express/pbkdf2hash"
 )
 
 // ExampleDeriveKey shows the raw PBKDF2-HMAC-SHA256 primitive. Because DeriveKey

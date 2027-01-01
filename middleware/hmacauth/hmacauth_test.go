@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/hmacauth"
+	"goported.com/express"
+	"goported.com/express/middleware/hmacauth"
 )
 
 var secret = []byte("shh")

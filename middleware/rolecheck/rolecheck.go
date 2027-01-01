@@ -43,7 +43,7 @@
 // strings is defined entirely by the Getter callback.
 package rolecheck
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // Options configures the role-check middleware.
 type Options struct {

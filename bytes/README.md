@@ -1,6 +1,6 @@
 # bytes — converts between byte counts and human readable strings
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/bytes.svg)](https://pkg.go.dev/github.com/malcolmston/express/bytes)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/bytes.svg)](https://pkg.go.dev/goported.com/express/bytes)
 [![Parity](https://img.shields.io/badge/parity-100%25-brightgreen)](https://github.com/malcolmston/go/tree/main/parity/express/nested/bytes)
 
 Package bytes converts between byte counts and human readable strings, modeled
@@ -21,11 +21,11 @@ in or printed out.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/bytes"
+import "goported.com/express/bytes"
 ```
 
 ## Usage
@@ -67,7 +67,7 @@ n, err := bytes.Parse("1.5MB")
 `B`, `KB`, `MB`, `GB`, `TB`, `PB`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/bytes).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/bytes).
 
 ## Measured parity
 
@@ -93,6 +93,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

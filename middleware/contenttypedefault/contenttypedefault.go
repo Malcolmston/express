@@ -40,7 +40,7 @@
 // own.
 package contenttypedefault
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // DefaultType is used when no Type option is supplied.
 const DefaultType = "application/octet-stream"

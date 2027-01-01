@@ -41,7 +41,7 @@
 // is a harmless no-op.
 package featureflag
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 const contextKey = "featureflags"
 

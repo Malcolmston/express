@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express/onfinished"
+	"goported.com/express/onfinished"
 )
 
 // ExampleTracker demonstrates the normal lifecycle of a response Tracker. A

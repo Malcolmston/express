@@ -39,7 +39,7 @@
 // only the X-Powered-By header and no other security headers.
 package hidepoweredby
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // Options configures the hidepoweredby middleware. The zero value is usable and
 // removes the X-Powered-By header entirely.

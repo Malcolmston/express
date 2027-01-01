@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // errReadCloser returns an error on Read to exercise the ReadAll failure path.

@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/frameguard"
+	"goported.com/express"
+	"goported.com/express/middleware/frameguard"
 )
 
 // Example mounts the frameguard middleware on an express application and drives

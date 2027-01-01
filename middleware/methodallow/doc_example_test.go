@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/methodallow"
+	"goported.com/express"
+	"goported.com/express/middleware/methodallow"
 )
 
 // ExampleNew demonstrates guarding an express application so it only accepts a

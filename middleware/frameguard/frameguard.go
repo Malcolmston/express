@@ -42,7 +42,7 @@ package frameguard
 import (
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Options configures the frameguard middleware. The zero value is usable and

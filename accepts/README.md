@@ -1,6 +1,6 @@
 # accepts — performs HTTP content negotiation based on the Accept, Accept-Language
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/accepts.svg)](https://pkg.go.dev/github.com/malcolmston/express/accepts)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/accepts.svg)](https://pkg.go.dev/goported.com/express/accepts)
 [![Parity](https://img.shields.io/badge/parity-100%25-brightgreen)](https://github.com/malcolmston/go/tree/main/parity/express/nested/accepts)
 
 Package accepts performs HTTP content negotiation based on the Accept,
@@ -21,11 +21,11 @@ able to produce ("offers") the client prefers.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/accepts"
+import "goported.com/express/accepts"
 ```
 
 ## Usage
@@ -71,7 +71,7 @@ gzip
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/accepts).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/accepts).
 
 ## Measured parity
 
@@ -96,6 +96,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -42,7 +42,7 @@
 // the choice of a valid token to the caller.
 package crossoriginresource
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // Options configures the crossoriginresource middleware. The zero value is
 // usable and yields Cross-Origin-Resource-Policy: same-origin.

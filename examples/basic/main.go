@@ -4,7 +4,7 @@ package main
 import (
 	"log"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 func main() {

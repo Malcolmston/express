@@ -1,6 +1,6 @@
 # throttle — rate-limits how often a function may run
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/throttle.svg)](https://pkg.go.dev/github.com/malcolmston/express/throttle)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/throttle.svg)](https://pkg.go.dev/goported.com/express/throttle)
 
 Package throttle rate-limits how often a function may run, invoking it at most
 once per a fixed wait duration. It is a stdlib-only Go port of lodash's
@@ -23,11 +23,11 @@ guarantees steady progress during a sustained burst.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/throttle"
+import "goported.com/express/throttle"
 ```
 
 ## Exported surface
@@ -66,7 +66,7 @@ import "github.com/malcolmston/express/throttle"
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/throttle).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/throttle).
 
 ## Deviations from upstream
 
@@ -75,6 +75,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

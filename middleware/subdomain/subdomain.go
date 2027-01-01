@@ -47,7 +47,7 @@ package subdomain
 import (
 	"strings"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Key is the request value key under which the extracted subdomain is stored.

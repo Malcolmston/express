@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/malcolmston/express/otpauth"
+	"goported.com/express/otpauth"
 )
 
 // ExampleURL builds a TOTP otpauth:// URI from a fixed configuration. The

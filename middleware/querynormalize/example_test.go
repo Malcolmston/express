@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/querynormalize"
+	"goported.com/express"
+	"goported.com/express/middleware/querynormalize"
 )
 
 // ExampleNew demonstrates canonicalizing the request query string before it

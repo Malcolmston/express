@@ -1,6 +1,6 @@
 # deburr — provides a faithful port of lodash's deburr utility
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/deburr.svg)](https://pkg.go.dev/github.com/malcolmston/express/deburr)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/deburr.svg)](https://pkg.go.dev/goported.com/express/deburr)
 [![Parity](https://img.shields.io/badge/parity-100%25-brightgreen)](https://github.com/malcolmston/go/tree/main/parity/express/nested/deburr)
 
 Package deburr provides a faithful port of lodash's deburr utility, built on
@@ -21,11 +21,11 @@ romanization.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/deburr"
+import "goported.com/express/deburr"
 ```
 
 ## Usage
@@ -50,7 +50,7 @@ deja vu — Creme Brulee
 | `func Deburr(s string) string` | Deburr converts Latin-1 Supplement and Latin Extended-A letters in s to their basic Latin equivalents and removes combining diacritical marks. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/deburr).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/deburr).
 
 ## Measured parity
 
@@ -75,6 +75,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

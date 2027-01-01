@@ -48,7 +48,7 @@ package rewrite
 import (
 	"regexp"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Rule describes a single rewrite. Exactly one of From or Pattern should be

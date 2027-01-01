@@ -43,7 +43,7 @@
 // responsibility for supplying a valid token onto the caller.
 package crossoriginembedder
 
-import "github.com/malcolmston/express"
+import "goported.com/express"
 
 // Options configures the crossoriginembedder middleware. The zero value is
 // usable and yields Cross-Origin-Embedder-Policy: require-corp.

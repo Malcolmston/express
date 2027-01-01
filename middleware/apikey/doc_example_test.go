@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/apikey"
+	"goported.com/express"
+	"goported.com/express/middleware/apikey"
 )
 
 // ExampleNew demonstrates guarding routes behind a static list of API keys. The

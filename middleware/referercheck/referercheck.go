@@ -43,7 +43,7 @@ package referercheck
 import (
 	"net/url"
 
-	"github.com/malcolmston/express"
+	"goported.com/express"
 )
 
 // Options configures the referer-check middleware.

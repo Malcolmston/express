@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/forcessl"
+	"goported.com/express"
+	"goported.com/express/middleware/forcessl"
 )
 
 // Example mounts the force-SSL middleware at the top of an express application

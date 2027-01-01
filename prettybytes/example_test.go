@@ -3,7 +3,7 @@ package prettybytes_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/prettybytes"
+	"goported.com/express/prettybytes"
 )
 
 // ExamplePrettyBytes renders a raw byte count as a compact, human-readable string

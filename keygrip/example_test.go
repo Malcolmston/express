@@ -3,7 +3,7 @@ package keygrip_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/keygrip"
+	"goported.com/express/keygrip"
 )
 
 // ExampleKeygrip demonstrates the basic sign-then-verify round trip. A Keygrip

@@ -1,6 +1,6 @@
 # spa — provides middleware for serving single-page applications
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/middleware/spa.svg)](https://pkg.go.dev/github.com/malcolmston/express/middleware/spa)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/middleware/spa.svg)](https://pkg.go.dev/goported.com/express/middleware/spa)
 
 Package spa provides middleware for serving single-page applications. It
 serves static files from a root directory and, for navigation requests that do
@@ -22,11 +22,11 @@ take over and render the right view.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/middleware/spa"
+import "goported.com/express/middleware/spa"
 ```
 
 ## Usage
@@ -85,7 +85,7 @@ missing:  404 not found
 `DefaultIndex`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/middleware/spa).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/middleware/spa).
 
 ## Deviations from upstream
 
@@ -94,6 +94,6 @@ module-wide [`API-DEVIATIONS.md`](../../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](../..).
+MIT, as part of [`goported.com/express`](../..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

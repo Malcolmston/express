@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/malcolmston/express/forwarded"
+	"goported.com/express/forwarded"
 )
 
 // ExampleForwarded shows the core parsing behavior of the package. The first

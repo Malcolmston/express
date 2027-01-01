@@ -1,6 +1,6 @@
 # prettybytes — converts a number of bytes into a compact
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/express/prettybytes.svg)](https://pkg.go.dev/github.com/malcolmston/express/prettybytes)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/express/prettybytes.svg)](https://pkg.go.dev/goported.com/express/prettybytes)
 [![Parity](https://img.shields.io/badge/parity-100%25-brightgreen)](https://github.com/malcolmston/go/tree/main/parity/express/nested/prettybytes)
 
 Package prettybytes converts a number of bytes into a compact, human readable
@@ -18,11 +18,11 @@ Options struct for finer control.
 ## Install
 
 ```sh
-go get github.com/malcolmston/express@v0.5.0
+go get goported.com/express@v0.6.0
 ```
 
 ```go
-import "github.com/malcolmston/express/prettybytes"
+import "goported.com/express/prettybytes"
 ```
 
 ## Usage
@@ -56,7 +56,7 @@ fmt.Println(prettybytes.PrettyBytesOpts(1024, prettybytes.Options{Binary: true})
 | `Options` | Options configures how a byte count is rendered. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/express/prettybytes).
+[pkg.go.dev](https://pkg.go.dev/goported.com/express/prettybytes).
 
 ## Measured parity
 
@@ -82,6 +82,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/express`](..).
+MIT, as part of [`goported.com/express`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

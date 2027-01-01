@@ -3,7 +3,7 @@ package sha256hex_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/express/sha256hex"
+	"goported.com/express/sha256hex"
 )
 
 // ExampleSHA256String hashes a string with SHA-256 and returns the digest as a

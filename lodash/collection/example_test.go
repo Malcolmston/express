@@ -6,7 +6,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/malcolmston/express/lodash/collection"
+	"goported.com/express/lodash/collection"
 )
 
 // This example groups a slice of words by their length. GroupBy takes an

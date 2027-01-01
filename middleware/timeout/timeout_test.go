@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/malcolmston/express"
-	"github.com/malcolmston/express/middleware/timeout"
+	"goported.com/express"
+	"goported.com/express/middleware/timeout"
 )
 
 // ExampleNew demonstrates the timeout middleware converting a slow handler into
