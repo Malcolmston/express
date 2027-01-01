@@ -339,15 +339,15 @@ func (res *Response) ClearCookie(name string) *Response {
 
 // setCookie assembles a Set-Cookie header value in Express's attribute order.
 type setCookie struct {
-	name, value   string
-	path, domain  string
-	maxAge        int
-	hasMaxAge     bool
-	expires       time.Time
-	hasExpires    bool
-	httpOnly      bool
-	secure        bool
-	sameSite      http.SameSite
+	name, value  string
+	path, domain string
+	maxAge       int
+	hasMaxAge    bool
+	expires      time.Time
+	hasExpires   bool
+	httpOnly     bool
+	secure       bool
+	sameSite     http.SameSite
 }
 
 func (sc setCookie) serialize() string {
