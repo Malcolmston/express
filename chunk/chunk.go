@@ -42,19 +42,18 @@ package chunk
 // The returned chunks reference freshly allocated slices; the input is not
 // mutated.
 func Chunk[T any](s []T, size int) [][]T {
-	if size <= 0 {
+	if size <= 0 || len(s) == 0 {
 		return [][]T{}
 	}
-	n := (len(s) + size - 1) / size
+	// Avoid overflowing len(s)+size-1 for very large sizes.
+	n := 1 + (len(s)-1)/size
 	result := make([][]T, 0, n)
-	for i := 0; i < len(s); i += size {
-		end := i + size
-		if end > len(s) {
-			end = len(s)
-		}
+	for i := 0; i < len(s); {
+		end := i + min(size, len(s)-i)
 		group := make([]T, end-i)
 		copy(group, s[i:end])
 		result = append(result, group)
+		i = end
 	}
 	return result
 }

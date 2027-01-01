@@ -1,6 +1,7 @@
 package chunk
 
 import (
+	"math"
 	"reflect"
 	"testing"
 )
@@ -17,6 +18,7 @@ func TestChunkInts(t *testing.T) {
 		{"size one", []int{1, 2, 3}, 1, [][]int{{1}, {2}, {3}}},
 		{"size equals length", []int{1, 2, 3}, 3, [][]int{{1, 2, 3}}},
 		{"size larger than length", []int{1, 2, 3}, 10, [][]int{{1, 2, 3}}},
+		{"maximum size", []int{1, 2, 3}, math.MaxInt, [][]int{{1, 2, 3}}},
 		{"empty input", []int{}, 3, [][]int{}},
 		{"nil input", nil, 3, [][]int{}},
 		{"zero size", []int{1, 2, 3}, 0, [][]int{}},
